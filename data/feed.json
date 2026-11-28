@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T07:34:43.959279+00:00",
+  "generated_at": "2026-11-28T16:46:28.341499+00:00",
   "window_days": 7,
   "items": [
     {
@@ -7,11 +7,11 @@
       "week": 12,
       "team_a": "Newman’s Owen",
       "score_a": 58.9,
-      "projected_a": 132.54,
+      "projected_a": 132.42,
       "team_b": "packerlove24",
       "score_b": 21.1,
-      "projected_b": 129.01,
-      "timestamp": 1795851283959.064
+      "projected_b": 129.15,
+      "timestamp": 1795884388341.2969
     },
     {
       "type": "live_score",
@@ -21,52 +21,52 @@
       "projected_a": 140.91,
       "team_b": "VRDNO",
       "score_b": 14.66,
-      "projected_b": 149.89,
-      "timestamp": 1795851283959.062
+      "projected_b": 150.47,
+      "timestamp": 1795884388341.295
     },
     {
       "type": "live_score",
       "week": 12,
       "team_a": "Supernovas",
       "score_a": 74.9,
-      "projected_a": 153.38,
+      "projected_a": 153.32,
       "team_b": "ROK Navy's Finest",
       "score_b": 30.5,
-      "projected_b": 135.56,
-      "timestamp": 1795851283959.059
+      "projected_b": 135.54,
+      "timestamp": 1795884388341.292
     },
     {
       "type": "live_score",
       "week": 12,
       "team_a": "Jake From State Farm",
       "score_a": 89.5,
-      "projected_a": 140.1,
+      "projected_a": 140.88,
       "team_b": "Tanner Time",
       "score_b": 20.86,
       "projected_b": 117.49,
-      "timestamp": 1795851283959.055
+      "timestamp": 1795884388341.2869
     },
     {
       "type": "live_score",
       "week": 12,
       "team_a": "Chig-a-Doodle-Doo",
       "score_a": 21.4,
-      "projected_a": 135.93,
+      "projected_a": 136.08,
       "team_b": "theMadgician",
       "score_b": 11.04,
-      "projected_b": 149.97,
-      "timestamp": 1795851283959.052
+      "projected_b": 150.87,
+      "timestamp": 1795884388341.284
     },
     {
       "type": "live_score",
       "week": 12,
       "team_a": "Big Dumb Sports",
       "score_a": 109.82,
-      "projected_a": 135.37,
+      "projected_a": 135.5,
       "team_b": "Supernova Takeover",
       "score_b": 64.5,
-      "projected_b": 139.84,
-      "timestamp": 1795851283959.033
+      "projected_b": 139.78,
+      "timestamp": 1795884388341.2659
     },
     {
       "type": "waiver_move",
