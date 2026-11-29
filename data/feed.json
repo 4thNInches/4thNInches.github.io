@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T16:46:28.341499+00:00",
+  "generated_at": "2026-11-29T01:09:18.149477+00:00",
   "window_days": 7,
   "items": [
     {
@@ -7,66 +7,81 @@
       "week": 12,
       "team_a": "Newman’s Owen",
       "score_a": 58.9,
-      "projected_a": 132.42,
+      "projected_a": 132.76,
       "team_b": "packerlove24",
       "score_b": 21.1,
-      "projected_b": 129.15,
-      "timestamp": 1795884388341.2969
+      "projected_b": 129.07,
+      "timestamp": 1795914558149.2568
     },
     {
       "type": "live_score",
       "week": 12,
       "team_a": "Bandits",
       "score_a": 83.14,
-      "projected_a": 140.91,
+      "projected_a": 141.07,
       "team_b": "VRDNO",
       "score_b": 14.66,
-      "projected_b": 150.47,
-      "timestamp": 1795884388341.295
+      "projected_b": 150.52,
+      "timestamp": 1795914558149.2542
     },
     {
       "type": "live_score",
       "week": 12,
       "team_a": "Supernovas",
       "score_a": 74.9,
-      "projected_a": 153.32,
+      "projected_a": 153.22,
       "team_b": "ROK Navy's Finest",
       "score_b": 30.5,
-      "projected_b": 135.54,
-      "timestamp": 1795884388341.292
+      "projected_b": 135.24,
+      "timestamp": 1795914558149.252
     },
     {
       "type": "live_score",
       "week": 12,
       "team_a": "Jake From State Farm",
       "score_a": 89.5,
-      "projected_a": 140.88,
+      "projected_a": 141.16,
       "team_b": "Tanner Time",
       "score_b": 20.86,
-      "projected_b": 117.49,
-      "timestamp": 1795884388341.2869
+      "projected_b": 117.57,
+      "timestamp": 1795914558149.2478
     },
     {
       "type": "live_score",
       "week": 12,
       "team_a": "Chig-a-Doodle-Doo",
       "score_a": 21.4,
-      "projected_a": 136.08,
+      "projected_a": 136.15,
       "team_b": "theMadgician",
       "score_b": 11.04,
-      "projected_b": 150.87,
-      "timestamp": 1795884388341.284
+      "projected_b": 150.1,
+      "timestamp": 1795914558149.2441
     },
     {
       "type": "live_score",
       "week": 12,
       "team_a": "Big Dumb Sports",
       "score_a": 109.82,
-      "projected_a": 135.5,
+      "projected_a": 135.77,
       "team_b": "Supernova Takeover",
       "score_b": 64.5,
-      "projected_b": 139.78,
-      "timestamp": 1795884388341.2659
+      "projected_b": 139.72,
+      "timestamp": 1795914558149.229
+    },
+    {
+      "type": "waiver_move",
+      "transaction_id": "1432517081273757696",
+      "timestamp": 1795901196357,
+      "manager_id": "matt",
+      "team_name": "theMadgician",
+      "added": {
+        "player_id": "13394",
+        "name": "Josh Cameron",
+        "position": "WR"
+      },
+      "dropped": null,
+      "faab": null,
+      "remark": null
     },
     {
       "type": "waiver_move",
@@ -419,21 +434,6 @@
         "position": "WR"
       },
       "faab": 40,
-      "remark": null
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1429957674681790464",
-      "timestamp": 1795290986275,
-      "manager_id": "matt",
-      "team_name": "theMadgician",
-      "added": {
-        "player_id": "13285",
-        "name": "Malachi Fields",
-        "position": "WR"
-      },
-      "dropped": null,
-      "faab": null,
       "remark": null
     }
   ]
