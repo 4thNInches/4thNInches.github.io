@@ -1,72 +1,91 @@
 {
-  "generated_at": "2026-11-29T13:09:44.924932+00:00",
+  "generated_at": "2026-11-29T22:37:08.158484+00:00",
   "window_days": 7,
   "items": [
     {
       "type": "live_score",
       "week": 12,
-      "team_a": "Newman’s Owen",
-      "score_a": 58.9,
-      "projected_a": 132.32,
-      "team_b": "packerlove24",
-      "score_b": 21.1,
-      "projected_b": 128.75,
-      "timestamp": 1795957784924.65
+      "team_a": "packerlove24",
+      "score_a": 107.34,
+      "projected_a": 131.67,
+      "team_b": "Newman’s Owen",
+      "score_b": 71.8,
+      "projected_b": 133.56,
+      "timestamp": 1795991828158.263
     },
     {
       "type": "live_score",
       "week": 12,
       "team_a": "Bandits",
-      "score_a": 83.14,
-      "projected_a": 140.97,
+      "score_a": 142.94,
+      "projected_a": 140.95,
       "team_b": "VRDNO",
-      "score_b": 14.66,
-      "projected_b": 149.27,
-      "timestamp": 1795957784924.647
+      "score_b": 88.76,
+      "projected_b": 133.2,
+      "timestamp": 1795991828158.26
     },
     {
       "type": "live_score",
       "week": 12,
       "team_a": "Supernovas",
-      "score_a": 74.9,
-      "projected_a": 153.25,
+      "score_a": 133.38,
+      "projected_a": 154.9,
       "team_b": "ROK Navy's Finest",
-      "score_b": 30.5,
-      "projected_b": 135.28,
-      "timestamp": 1795957784924.645
+      "score_b": 101.44,
+      "projected_b": 117.55,
+      "timestamp": 1795991828158.258
     },
     {
       "type": "live_score",
       "week": 12,
       "team_a": "Jake From State Farm",
-      "score_a": 89.5,
-      "projected_a": 137.38,
+      "score_a": 161.92,
+      "projected_a": 137.91,
       "team_b": "Tanner Time",
-      "score_b": 20.86,
-      "projected_b": 117.33,
-      "timestamp": 1795957784924.642
+      "score_b": 64.86,
+      "projected_b": 117.3,
+      "timestamp": 1795991828158.2551
     },
     {
       "type": "live_score",
       "week": 12,
-      "team_a": "Chig-a-Doodle-Doo",
-      "score_a": 21.4,
-      "projected_a": 135.95,
-      "team_b": "theMadgician",
-      "score_b": 11.04,
-      "projected_b": 149.51,
-      "timestamp": 1795957784924.638
+      "team_a": "theMadgician",
+      "score_a": 95.44,
+      "projected_a": 138.14,
+      "team_b": "Chig-a-Doodle-Doo",
+      "score_b": 74.72,
+      "projected_b": 135.69,
+      "timestamp": 1795991828158.252
     },
     {
       "type": "live_score",
       "week": 12,
-      "team_a": "Big Dumb Sports",
-      "score_a": 109.82,
-      "projected_a": 135.75,
-      "team_b": "Supernova Takeover",
-      "score_b": 64.5,
-      "projected_b": 139.76,
-      "timestamp": 1795957784924.6199
+      "team_a": "Supernova Takeover",
+      "score_a": 152.42,
+      "projected_a": 139.91,
+      "team_b": "Big Dumb Sports",
+      "score_b": 128.82,
+      "projected_b": 136.67,
+      "timestamp": 1795991828158.233
+    },
+    {
+      "type": "waiver_move",
+      "transaction_id": "1432795680111345664",
+      "timestamp": 1795967619496,
+      "manager_id": "bob",
+      "team_name": "packerlove24",
+      "added": {
+        "player_id": "4177",
+        "name": "Mack Hollins",
+        "position": "WR"
+      },
+      "dropped": {
+        "player_id": "13317",
+        "name": "Ted Hurst III",
+        "position": "WR"
+      },
+      "faab": null,
+      "remark": null
     },
     {
       "type": "waiver_move",
@@ -381,40 +400,6 @@
         "position": "TE"
       },
       "faab": 0,
-      "remark": null
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1430286071266054144",
-      "timestamp": 1795369282121,
-      "manager_id": "mark",
-      "team_name": "Supernovas",
-      "added": {
-        "player_id": "11565",
-        "name": "J.J. McCarthy",
-        "position": "QB"
-      },
-      "dropped": null,
-      "faab": null,
-      "remark": "depth"
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1430266316580741120",
-      "timestamp": 1795364572237,
-      "manager_id": "owen",
-      "team_name": "Newman’s Owen",
-      "added": {
-        "player_id": "6650",
-        "name": "Chase McLaughlin",
-        "position": "K"
-      },
-      "dropped": {
-        "player_id": "6083",
-        "name": "Matt Gay",
-        "position": "K"
-      },
-      "faab": null,
       "remark": null
     }
   ]
