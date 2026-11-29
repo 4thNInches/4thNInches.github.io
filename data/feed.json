@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T01:09:18.149477+00:00",
+  "generated_at": "2026-11-29T13:09:44.924932+00:00",
   "window_days": 7,
   "items": [
     {
@@ -7,66 +7,66 @@
       "week": 12,
       "team_a": "Newman’s Owen",
       "score_a": 58.9,
-      "projected_a": 132.76,
+      "projected_a": 132.32,
       "team_b": "packerlove24",
       "score_b": 21.1,
-      "projected_b": 129.07,
-      "timestamp": 1795914558149.2568
+      "projected_b": 128.75,
+      "timestamp": 1795957784924.65
     },
     {
       "type": "live_score",
       "week": 12,
       "team_a": "Bandits",
       "score_a": 83.14,
-      "projected_a": 141.07,
+      "projected_a": 140.97,
       "team_b": "VRDNO",
       "score_b": 14.66,
-      "projected_b": 150.52,
-      "timestamp": 1795914558149.2542
+      "projected_b": 149.27,
+      "timestamp": 1795957784924.647
     },
     {
       "type": "live_score",
       "week": 12,
       "team_a": "Supernovas",
       "score_a": 74.9,
-      "projected_a": 153.22,
+      "projected_a": 153.25,
       "team_b": "ROK Navy's Finest",
       "score_b": 30.5,
-      "projected_b": 135.24,
-      "timestamp": 1795914558149.252
+      "projected_b": 135.28,
+      "timestamp": 1795957784924.645
     },
     {
       "type": "live_score",
       "week": 12,
       "team_a": "Jake From State Farm",
       "score_a": 89.5,
-      "projected_a": 141.16,
+      "projected_a": 137.38,
       "team_b": "Tanner Time",
       "score_b": 20.86,
-      "projected_b": 117.57,
-      "timestamp": 1795914558149.2478
+      "projected_b": 117.33,
+      "timestamp": 1795957784924.642
     },
     {
       "type": "live_score",
       "week": 12,
       "team_a": "Chig-a-Doodle-Doo",
       "score_a": 21.4,
-      "projected_a": 136.15,
+      "projected_a": 135.95,
       "team_b": "theMadgician",
       "score_b": 11.04,
-      "projected_b": 150.1,
-      "timestamp": 1795914558149.2441
+      "projected_b": 149.51,
+      "timestamp": 1795957784924.638
     },
     {
       "type": "live_score",
       "week": 12,
       "team_a": "Big Dumb Sports",
       "score_a": 109.82,
-      "projected_a": 135.77,
+      "projected_a": 135.75,
       "team_b": "Supernova Takeover",
       "score_b": 64.5,
-      "projected_b": 139.72,
-      "timestamp": 1795914558149.229
+      "projected_b": 139.76,
+      "timestamp": 1795957784924.6199
     },
     {
       "type": "waiver_move",
@@ -415,25 +415,6 @@
         "position": "K"
       },
       "faab": null,
-      "remark": null
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1429704861825396760",
-      "timestamp": 1795313647125,
-      "manager_id": "dennis",
-      "team_name": "Big Dumb Sports",
-      "added": {
-        "player_id": "12512",
-        "name": "Quinshon Judkins",
-        "position": "RB"
-      },
-      "dropped": {
-        "player_id": "10213",
-        "name": "Tre Tucker",
-        "position": "WR"
-      },
-      "faab": 40,
       "remark": null
     }
   ]
