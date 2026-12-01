@@ -1,0 +1,27 @@
+{
+  "season": "2026",
+  "week": 12,
+  "context": "This week's 12 teams put up 1626.86 points between them, 135.57 a team. Jake From State Farm throttled Tanner Time by 103.86 points -- the 9th-biggest blowout in league history.",
+  "awards": [
+    {
+      "type": "best_bench",
+      "name": "Best Bench",
+      "text": "theMadgician's bench outscored their good sense: 93.5 points left sitting, 43.0 of it from Rhamondre Stevenson alone."
+    },
+    {
+      "type": "you_didnt_lose",
+      "name": "You Didn't Lose!",
+      "text": "Proof records can lie: Chig-a-Doodle-Doo beat theMadgician despite the 8th-worst score of the week."
+    },
+    {
+      "type": "great_defense",
+      "name": "Great Defense!",
+      "text": "Tanner Time put up 73.86 -- the 12th-worst week anyone had -- and Jake From State Farm happily took the free win."
+    },
+    {
+      "type": "mega_blowout",
+      "name": "Mega Blowout",
+      "text": "Not close: Jake From State Farm beat Tanner Time by 103.86 points, 177.72 to 73.86."
+    }
+  ]
+}

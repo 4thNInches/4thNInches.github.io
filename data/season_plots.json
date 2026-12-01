@@ -1,384 +1,384 @@
 {
   "season": "2026",
-  "weeks_complete": 11,
+  "weeks_complete": 12,
   "teams": {
     "mikey_g": {
       "team_name": "Supernova Takeover",
-      "wins": 6,
+      "wins": 7,
       "losses": 5,
       "ties": 0,
-      "xwins": 5.45,
+      "xwins": 6.45,
       "luck_delta": 0.55,
       "positional_ppw": {
-        "QB": 24.02,
-        "RB": 18.09,
-        "WR": 11.39,
-        "TE": 11.22,
-        "K": 7.26,
-        "DEF": 7.91
+        "QB": 23.56,
+        "RB": 19.61,
+        "WR": 12.0,
+        "TE": 11.25,
+        "K": 7.36,
+        "DEF": 7.58
       },
       "positional_ranks": {
-        "DEF": 8,
-        "RB": 1,
-        "TE": 5,
-        "K": 11,
         "QB": 3,
-        "WR": 10
+        "WR": 10,
+        "TE": 5,
+        "RB": 1,
+        "K": 10,
+        "DEF": 7
       },
       "streak": {
-        "type": "L",
+        "type": "W",
         "length": 1
       },
-      "last_week_rank": 8,
-      "last_week_score": 118.3,
-      "last_week_bench_points": 14.7
+      "last_week_rank": 1,
+      "last_week_score": 203.42,
+      "last_week_bench_points": 56.6
     },
     "john": {
       "team_name": "Chig-a-Doodle-Doo",
-      "wins": 4,
+      "wins": 5,
       "losses": 7,
       "ties": 0,
-      "xwins": 5.0,
-      "luck_delta": -1.0,
+      "xwins": 5.36,
+      "luck_delta": -0.36,
       "positional_ppw": {
-        "QB": 20.33,
-        "RB": 12.16,
-        "WR": 15.06,
-        "TE": 7.89,
-        "K": 8.58,
-        "DEF": 9.09
+        "QB": 20.0,
+        "RB": 11.56,
+        "WR": 15.32,
+        "TE": 7.8,
+        "K": 8.2,
+        "DEF": 9.5
       },
       "positional_ranks": {
-        "DEF": 6,
-        "RB": 10,
-        "TE": 10,
-        "K": 7,
         "QB": 7,
-        "WR": 6
+        "WR": 3,
+        "TE": 9,
+        "RB": 10,
+        "K": 8,
+        "DEF": 6
       },
       "streak": {
-        "type": "L",
-        "length": 4
+        "type": "W",
+        "length": 1
       },
-      "last_week_rank": 6,
-      "last_week_score": 131.54,
-      "last_week_bench_points": 39.7
+      "last_week_rank": 8,
+      "last_week_score": 118.82,
+      "last_week_bench_points": 42.7
     },
     "anthony": {
       "team_name": "Tanner Time",
       "wins": 2,
-      "losses": 9,
+      "losses": 10,
       "ties": 0,
       "xwins": 1.64,
       "luck_delta": 0.36,
       "positional_ppw": {
-        "QB": 14.86,
-        "RB": 9.72,
-        "WR": 9.4,
-        "TE": 8.76,
-        "K": 9.34,
-        "DEF": 10.91
+        "QB": 13.74,
+        "RB": 9.7,
+        "WR": 9.56,
+        "TE": 7.96,
+        "K": 9.38,
+        "DEF": 10.75
       },
       "positional_ranks": {
-        "DEF": 1,
-        "RB": 12,
-        "TE": 7,
-        "K": 6,
         "QB": 12,
-        "WR": 12
+        "WR": 12,
+        "TE": 8,
+        "RB": 12,
+        "K": 6,
+        "DEF": 3
       },
       "streak": {
         "type": "L",
-        "length": 4
+        "length": 5
       },
       "last_week_rank": 12,
-      "last_week_score": 81.7,
-      "last_week_bench_points": 11.4
+      "last_week_score": 73.86,
+      "last_week_bench_points": 28.4
     },
     "dennis": {
       "team_name": "Big Dumb Sports",
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "xwins": 5.36,
-      "luck_delta": -1.36,
+      "xwins": 6.18,
+      "luck_delta": -2.18,
       "positional_ppw": {
-        "QB": 19.82,
-        "RB": 16.78,
-        "WR": 10.81,
-        "TE": 5.95,
-        "K": 10.49,
-        "DEF": 9.82
+        "QB": 19.57,
+        "RB": 17.42,
+        "WR": 10.76,
+        "TE": 6.15,
+        "K": 10.53,
+        "DEF": 10.08
       },
       "positional_ranks": {
-        "DEF": 4,
-        "RB": 3,
-        "TE": 12,
-        "K": 3,
         "QB": 8,
-        "WR": 11
+        "WR": 11,
+        "TE": 12,
+        "RB": 3,
+        "K": 4,
+        "DEF": 5
       },
       "streak": {
-        "type": "W",
-        "length": 2
+        "type": "L",
+        "length": 1
       },
-      "last_week_rank": 2,
-      "last_week_score": 145.66,
-      "last_week_bench_points": 16.3
+      "last_week_rank": 3,
+      "last_week_score": 153.72,
+      "last_week_bench_points": 21.3
     },
     "matt": {
       "team_name": "theMadgician",
       "wins": 9,
-      "losses": 2,
-      "ties": 0,
-      "xwins": 6.91,
-      "luck_delta": 2.09,
-      "positional_ppw": {
-        "QB": 27.88,
-        "RB": 15.71,
-        "WR": 15.15,
-        "TE": 8.51,
-        "K": 11.0,
-        "DEF": 6.91
-      },
-      "positional_ranks": {
-        "DEF": 9,
-        "RB": 5,
-        "TE": 8,
-        "K": 2,
-        "QB": 1,
-        "WR": 5
-      },
-      "streak": {
-        "type": "L",
-        "length": 1
-      },
-      "last_week_rank": 11,
-      "last_week_score": 97.76,
-      "last_week_bench_points": 4.5
-    },
-    "nick": {
-      "team_name": "Jake From State Farm",
-      "wins": 7,
-      "losses": 4,
-      "ties": 0,
-      "xwins": 5.45,
-      "luck_delta": 1.55,
-      "positional_ppw": {
-        "QB": 16.4,
-        "RB": 13.23,
-        "WR": 11.83,
-        "TE": 15.85,
-        "K": 10.33,
-        "DEF": 8.36
-      },
-      "positional_ranks": {
-        "DEF": 7,
-        "RB": 9,
-        "TE": 1,
-        "K": 4,
-        "QB": 11,
-        "WR": 9
-      },
-      "streak": {
-        "type": "W",
-        "length": 2
-      },
-      "last_week_rank": 5,
-      "last_week_score": 136.22,
-      "last_week_bench_points": 77.96
-    },
-    "mark": {
-      "team_name": "Supernovas",
-      "wins": 4,
-      "losses": 7,
-      "ties": 0,
-      "xwins": 6.64,
-      "luck_delta": -2.64,
-      "positional_ppw": {
-        "QB": 20.63,
-        "RB": 15.71,
-        "WR": 16.2,
-        "TE": 10.66,
-        "K": 6.94,
-        "DEF": 10.91
-      },
-      "positional_ranks": {
-        "DEF": 2,
-        "RB": 6,
-        "TE": 6,
-        "K": 12,
-        "QB": 6,
-        "WR": 2
-      },
-      "streak": {
-        "type": "W",
-        "length": 3
-      },
-      "last_week_rank": 1,
-      "last_week_score": 161.76,
-      "last_week_bench_points": 47.02
-    },
-    "bill_m": {
-      "team_name": "Bandits",
-      "wins": 4,
-      "losses": 7,
-      "ties": 0,
-      "xwins": 5.55,
-      "luck_delta": -1.55,
-      "positional_ppw": {
-        "QB": 21.91,
-        "RB": 18.0,
-        "WR": 12.75,
-        "TE": 7.73,
-        "K": 11.19,
-        "DEF": 4.64
-      },
-      "positional_ranks": {
-        "DEF": 12,
-        "RB": 2,
-        "TE": 11,
-        "K": 1,
-        "QB": 5,
-        "WR": 8
-      },
-      "streak": {
-        "type": "W",
-        "length": 1
-      },
-      "last_week_rank": 3,
-      "last_week_score": 139.1,
-      "last_week_bench_points": 20.9
-    },
-    "mikey_k": {
-      "team_name": "ROK Navy's Finest",
-      "wins": 4,
-      "losses": 7,
-      "ties": 0,
-      "xwins": 4.82,
-      "luck_delta": -0.82,
-      "positional_ppw": {
-        "QB": 18.87,
-        "RB": 13.66,
-        "WR": 15.42,
-        "TE": 8.26,
-        "K": 10.15,
-        "DEF": 5.55
-      },
-      "positional_ranks": {
-        "DEF": 10,
-        "RB": 8,
-        "TE": 9,
-        "K": 5,
-        "QB": 10,
-        "WR": 3
-      },
-      "streak": {
-        "type": "L",
-        "length": 3
-      },
-      "last_week_rank": 9,
-      "last_week_score": 116.5,
-      "last_week_bench_points": 26.9
-    },
-    "owen": {
-      "team_name": "Newman’s Owen",
-      "wins": 8,
       "losses": 3,
       "ties": 0,
-      "xwins": 5.0,
-      "luck_delta": 3.0,
+      "xwins": 7.09,
+      "luck_delta": 1.91,
       "positional_ppw": {
-        "QB": 19.81,
-        "RB": 11.59,
-        "WR": 15.41,
-        "TE": 11.63,
-        "K": 7.57,
-        "DEF": 5.55
+        "QB": 25.85,
+        "RB": 15.55,
+        "WR": 14.8,
+        "TE": 8.64,
+        "K": 11.44,
+        "DEF": 7.0
       },
       "positional_ranks": {
-        "DEF": 11,
-        "RB": 11,
-        "TE": 4,
-        "K": 10,
-        "QB": 9,
-        "WR": 4
-      },
-      "streak": {
-        "type": "W",
-        "length": 1
-      },
-      "last_week_rank": 7,
-      "last_week_score": 118.94,
-      "last_week_bench_points": 12.9
-    },
-    "bob": {
-      "team_name": "packerlove24",
-      "wins": 10,
-      "losses": 1,
-      "ties": 0,
-      "xwins": 8.55,
-      "luck_delta": 1.45,
-      "positional_ppw": {
-        "QB": 27.44,
-        "RB": 16.78,
-        "WR": 16.32,
-        "TE": 13.25,
-        "K": 8.18,
-        "DEF": 10.91
-      },
-      "positional_ranks": {
-        "DEF": 3,
-        "RB": 4,
-        "TE": 2,
-        "K": 8,
         "QB": 2,
-        "WR": 1
-      },
-      "streak": {
-        "type": "W",
-        "length": 4
-      },
-      "last_week_rank": 4,
-      "last_week_score": 137.4,
-      "last_week_bench_points": 57.36
-    },
-    "kodi": {
-      "team_name": "VRDNO",
-      "wins": 4,
-      "losses": 7,
-      "ties": 0,
-      "xwins": 5.64,
-      "luck_delta": -1.64,
-      "positional_ppw": {
-        "QB": 22.67,
-        "RB": 15.09,
-        "WR": 14.44,
-        "TE": 12.72,
-        "K": 8.18,
-        "DEF": 9.55
-      },
-      "positional_ranks": {
-        "DEF": 5,
-        "RB": 7,
-        "TE": 3,
-        "K": 9,
-        "QB": 4,
-        "WR": 7
+        "WR": 7,
+        "TE": 7,
+        "RB": 6,
+        "K": 1,
+        "DEF": 9
       },
       "streak": {
         "type": "L",
         "length": 2
       },
       "last_week_rank": 10,
-      "last_week_score": 105.86,
-      "last_week_bench_points": 1.3
+      "last_week_score": 113.24,
+      "last_week_bench_points": 93.5
+    },
+    "nick": {
+      "team_name": "Jake From State Farm",
+      "wins": 8,
+      "losses": 4,
+      "ties": 0,
+      "xwins": 6.36,
+      "luck_delta": 1.64,
+      "positional_ppw": {
+        "QB": 16.39,
+        "RB": 13.75,
+        "WR": 13.7,
+        "TE": 15.23,
+        "K": 10.26,
+        "DEF": 7.5
+      },
+      "positional_ranks": {
+        "QB": 11,
+        "WR": 8,
+        "TE": 1,
+        "RB": 8,
+        "K": 5,
+        "DEF": 8
+      },
+      "streak": {
+        "type": "W",
+        "length": 3
+      },
+      "last_week_rank": 2,
+      "last_week_score": 177.72,
+      "last_week_bench_points": 76.48
+    },
+    "mark": {
+      "team_name": "Supernovas",
+      "wins": 5,
+      "losses": 7,
+      "ties": 0,
+      "xwins": 7.27,
+      "luck_delta": -2.27,
+      "positional_ppw": {
+        "QB": 19.5,
+        "RB": 16.29,
+        "WR": 15.73,
+        "TE": 10.97,
+        "K": 7.27,
+        "DEF": 11.67
+      },
+      "positional_ranks": {
+        "QB": 9,
+        "WR": 2,
+        "TE": 6,
+        "RB": 4,
+        "K": 11,
+        "DEF": 1
+      },
+      "streak": {
+        "type": "W",
+        "length": 4
+      },
+      "last_week_rank": 5,
+      "last_week_score": 145.8,
+      "last_week_bench_points": 47.22
+    },
+    "bill_m": {
+      "team_name": "Bandits",
+      "wins": 4,
+      "losses": 8,
+      "ties": 0,
+      "xwins": 6.09,
+      "luck_delta": -2.09,
+      "positional_ppw": {
+        "QB": 22.22,
+        "RB": 18.94,
+        "WR": 12.32,
+        "TE": 7.14,
+        "K": 11.27,
+        "DEF": 5.25
+      },
+      "positional_ranks": {
+        "QB": 4,
+        "WR": 9,
+        "TE": 11,
+        "RB": 2,
+        "K": 2,
+        "DEF": 12
+      },
+      "streak": {
+        "type": "L",
+        "length": 1
+      },
+      "last_week_rank": 6,
+      "last_week_score": 142.94,
+      "last_week_bench_points": 67.32
+    },
+    "mikey_k": {
+      "team_name": "ROK Navy's Finest",
+      "wins": 4,
+      "losses": 8,
+      "ties": 0,
+      "xwins": 4.91,
+      "luck_delta": -0.91,
+      "positional_ppw": {
+        "QB": 18.07,
+        "RB": 13.75,
+        "WR": 15.05,
+        "TE": 7.54,
+        "K": 10.81,
+        "DEF": 6.08
+      },
+      "positional_ranks": {
+        "QB": 10,
+        "WR": 5,
+        "TE": 10,
+        "RB": 9,
+        "K": 3,
+        "DEF": 10
+      },
+      "streak": {
+        "type": "L",
+        "length": 4
+      },
+      "last_week_rank": 11,
+      "last_week_score": 103.84,
+      "last_week_bench_points": 54.7
+    },
+    "owen": {
+      "team_name": "Newman’s Owen",
+      "wins": 8,
+      "losses": 4,
+      "ties": 0,
+      "xwins": 5.27,
+      "luck_delta": 2.73,
+      "positional_ppw": {
+        "QB": 20.77,
+        "RB": 11.43,
+        "WR": 15.15,
+        "TE": 11.57,
+        "K": 6.94,
+        "DEF": 5.5
+      },
+      "positional_ranks": {
+        "QB": 6,
+        "WR": 4,
+        "TE": 4,
+        "RB": 11,
+        "K": 12,
+        "DEF": 11
+      },
+      "streak": {
+        "type": "L",
+        "length": 1
+      },
+      "last_week_rank": 9,
+      "last_week_score": 116.3,
+      "last_week_bench_points": 52.8
+    },
+    "bob": {
+      "team_name": "packerlove24",
+      "wins": 11,
+      "losses": 1,
+      "ties": 0,
+      "xwins": 9.0,
+      "luck_delta": 2.0,
+      "positional_ppw": {
+        "QB": 27.0,
+        "RB": 16.06,
+        "WR": 16.04,
+        "TE": 13.6,
+        "K": 8.21,
+        "DEF": 10.83
+      },
+      "positional_ranks": {
+        "QB": 1,
+        "WR": 1,
+        "TE": 2,
+        "RB": 5,
+        "K": 7,
+        "DEF": 2
+      },
+      "streak": {
+        "type": "W",
+        "length": 5
+      },
+      "last_week_rank": 7,
+      "last_week_score": 125.64,
+      "last_week_bench_points": 65.54
+    },
+    "kodi": {
+      "team_name": "VRDNO",
+      "wins": 5,
+      "losses": 7,
+      "ties": 0,
+      "xwins": 6.36,
+      "luck_delta": -1.36,
+      "positional_ppw": {
+        "QB": 21.38,
+        "RB": 15.48,
+        "WR": 14.92,
+        "TE": 12.2,
+        "K": 8.08,
+        "DEF": 10.42
+      },
+      "positional_ranks": {
+        "QB": 5,
+        "WR": 6,
+        "TE": 3,
+        "RB": 7,
+        "K": 9,
+        "DEF": 4
+      },
+      "streak": {
+        "type": "W",
+        "length": 1
+      },
+      "last_week_rank": 4,
+      "last_week_score": 151.56,
+      "last_week_bench_points": 32.3
     }
   },
   "flex_distribution": {
-    "RB": 23.1,
-    "WR": 59.1,
-    "TE": 17.8
+    "RB": 22.6,
+    "WR": 59.4,
+    "TE": 18.1
   },
   "what_if_grid": {
     "managers": [
@@ -412,73 +412,73 @@
     "cells": {
       "mikey_g": {
         "mikey_g": {
-          "wins": 6,
+          "wins": 7,
           "losses": 5,
           "ties": 0,
           "delta": 0
         },
         "john": {
-          "wins": 5,
+          "wins": 6,
           "losses": 6,
           "ties": 0,
           "delta": -1
         },
         "anthony": {
-          "wins": 8,
+          "wins": 9,
           "losses": 3,
           "ties": 0,
           "delta": 2
         },
         "dennis": {
-          "wins": 5,
+          "wins": 6,
           "losses": 6,
           "ties": 0,
           "delta": -1
         },
         "matt": {
-          "wins": 7,
+          "wins": 8,
           "losses": 4,
           "ties": 0,
           "delta": 1
         },
         "nick": {
-          "wins": 5,
+          "wins": 6,
           "losses": 6,
           "ties": 0,
           "delta": -1
         },
         "mark": {
-          "wins": 5,
+          "wins": 6,
           "losses": 6,
           "ties": 0,
           "delta": -1
         },
         "bill_m": {
-          "wins": 3,
+          "wins": 4,
           "losses": 8,
           "ties": 0,
           "delta": -3
         },
         "mikey_k": {
-          "wins": 7,
+          "wins": 8,
           "losses": 4,
           "ties": 0,
           "delta": 1
         },
         "owen": {
-          "wins": 6,
+          "wins": 7,
           "losses": 5,
           "ties": 0,
           "delta": 0
         },
         "bob": {
-          "wins": 5,
+          "wins": 6,
           "losses": 6,
           "ties": 0,
           "delta": -1
         },
         "kodi": {
-          "wins": 4,
+          "wins": 5,
           "losses": 7,
           "ties": 0,
           "delta": -2
@@ -487,147 +487,147 @@
       "john": {
         "mikey_g": {
           "wins": 5,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
-          "delta": 1
+          "delta": 0
         },
         "john": {
-          "wins": 4,
+          "wins": 5,
           "losses": 7,
           "ties": 0,
           "delta": 0
         },
         "anthony": {
           "wins": 6,
-          "losses": 5,
-          "ties": 0,
-          "delta": 2
-        },
-        "dennis": {
-          "wins": 5,
           "losses": 6,
           "ties": 0,
           "delta": 1
         },
+        "dennis": {
+          "wins": 5,
+          "losses": 7,
+          "ties": 0,
+          "delta": 0
+        },
         "matt": {
-          "wins": 7,
+          "wins": 8,
           "losses": 4,
           "ties": 0,
           "delta": 3
         },
         "nick": {
-          "wins": 5,
+          "wins": 6,
           "losses": 6,
           "ties": 0,
           "delta": 1
         },
         "mark": {
-          "wins": 5,
+          "wins": 6,
           "losses": 6,
           "ties": 0,
           "delta": 1
         },
         "bill_m": {
           "wins": 4,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
-          "delta": 0
+          "delta": -1
         },
         "mikey_k": {
           "wins": 4,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
-          "delta": 0
+          "delta": -1
         },
         "owen": {
           "wins": 8,
-          "losses": 3,
+          "losses": 4,
           "ties": 0,
-          "delta": 4
+          "delta": 3
         },
         "bob": {
-          "wins": 5,
+          "wins": 6,
           "losses": 6,
           "ties": 0,
           "delta": 1
         },
         "kodi": {
           "wins": 1,
-          "losses": 10,
+          "losses": 11,
           "ties": 0,
-          "delta": -3
+          "delta": -4
         }
       },
       "anthony": {
         "mikey_g": {
           "wins": 2,
-          "losses": 9,
+          "losses": 10,
           "ties": 0,
           "delta": 0
         },
         "john": {
           "wins": 2,
-          "losses": 9,
+          "losses": 10,
           "ties": 0,
           "delta": 0
         },
         "anthony": {
           "wins": 2,
-          "losses": 9,
+          "losses": 10,
           "ties": 0,
           "delta": 0
         },
         "dennis": {
           "wins": 1,
-          "losses": 10,
+          "losses": 11,
           "ties": 0,
           "delta": -1
         },
         "matt": {
           "wins": 4,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
           "delta": 2
         },
         "nick": {
           "wins": 2,
-          "losses": 9,
+          "losses": 10,
           "ties": 0,
           "delta": 0
         },
         "mark": {
           "wins": 1,
-          "losses": 10,
+          "losses": 11,
           "ties": 0,
           "delta": -1
         },
         "bill_m": {
           "wins": 1,
-          "losses": 10,
+          "losses": 11,
           "ties": 0,
           "delta": -1
         },
         "mikey_k": {
           "wins": 2,
-          "losses": 9,
+          "losses": 10,
           "ties": 0,
           "delta": 0
         },
         "owen": {
           "wins": 1,
-          "losses": 10,
+          "losses": 11,
           "ties": 0,
           "delta": -1
         },
         "bob": {
           "wins": 1,
-          "losses": 10,
+          "losses": 11,
           "ties": 0,
           "delta": -1
         },
         "kodi": {
           "wins": 1,
-          "losses": 10,
+          "losses": 11,
           "ties": 0,
           "delta": -1
         }
@@ -635,220 +635,220 @@
       "dennis": {
         "mikey_g": {
           "wins": 7,
-          "losses": 4,
+          "losses": 5,
           "ties": 0,
           "delta": 3
         },
         "john": {
-          "wins": 5,
+          "wins": 6,
           "losses": 6,
           "ties": 0,
-          "delta": 1
+          "delta": 2
         },
         "anthony": {
           "wins": 5,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
           "delta": 1
         },
         "dennis": {
           "wins": 4,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
           "delta": 0
         },
         "matt": {
-          "wins": 6,
-          "losses": 5,
-          "ties": 0,
-          "delta": 2
-        },
-        "nick": {
-          "wins": 5,
-          "losses": 6,
-          "ties": 0,
-          "delta": 1
-        },
-        "mark": {
-          "wins": 6,
-          "losses": 5,
-          "ties": 0,
-          "delta": 2
-        },
-        "bill_m": {
-          "wins": 3,
-          "losses": 8,
-          "ties": 0,
-          "delta": -1
-        },
-        "mikey_k": {
           "wins": 7,
-          "losses": 4,
+          "losses": 5,
           "ties": 0,
           "delta": 3
         },
-        "owen": {
-          "wins": 5,
-          "losses": 6,
-          "ties": 0,
-          "delta": 1
-        },
-        "bob": {
+        "nick": {
           "wins": 6,
-          "losses": 5,
+          "losses": 6,
           "ties": 0,
           "delta": 2
         },
-        "kodi": {
+        "mark": {
+          "wins": 7,
+          "losses": 5,
+          "ties": 0,
+          "delta": 3
+        },
+        "bill_m": {
           "wins": 4,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
           "delta": 0
+        },
+        "mikey_k": {
+          "wins": 8,
+          "losses": 4,
+          "ties": 0,
+          "delta": 4
+        },
+        "owen": {
+          "wins": 6,
+          "losses": 6,
+          "ties": 0,
+          "delta": 2
+        },
+        "bob": {
+          "wins": 7,
+          "losses": 5,
+          "ties": 0,
+          "delta": 3
+        },
+        "kodi": {
+          "wins": 5,
+          "losses": 7,
+          "ties": 0,
+          "delta": 1
         }
       },
       "matt": {
         "mikey_g": {
           "wins": 6,
-          "losses": 5,
+          "losses": 6,
           "ties": 0,
           "delta": -3
         },
         "john": {
           "wins": 4,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
           "delta": -5
         },
         "anthony": {
           "wins": 9,
-          "losses": 2,
+          "losses": 3,
           "ties": 0,
           "delta": 0
         },
         "dennis": {
           "wins": 7,
-          "losses": 4,
+          "losses": 5,
           "ties": 0,
           "delta": -2
         },
         "matt": {
           "wins": 9,
-          "losses": 2,
+          "losses": 3,
           "ties": 0,
           "delta": 0
         },
         "nick": {
-          "wins": 7,
+          "wins": 8,
           "losses": 4,
+          "ties": 0,
+          "delta": -1
+        },
+        "mark": {
+          "wins": 7,
+          "losses": 5,
           "ties": 0,
           "delta": -2
         },
-        "mark": {
-          "wins": 6,
-          "losses": 5,
-          "ties": 0,
-          "delta": -3
-        },
         "bill_m": {
           "wins": 5,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
           "delta": -4
         },
         "mikey_k": {
           "wins": 8,
-          "losses": 3,
+          "losses": 4,
           "ties": 0,
           "delta": -1
         },
         "owen": {
           "wins": 7,
-          "losses": 4,
+          "losses": 5,
           "ties": 0,
           "delta": -2
         },
         "bob": {
           "wins": 10,
-          "losses": 1,
+          "losses": 2,
           "ties": 0,
           "delta": 1
         },
         "kodi": {
           "wins": 7,
-          "losses": 4,
+          "losses": 5,
           "ties": 0,
           "delta": -2
         }
       },
       "nick": {
         "mikey_g": {
-          "wins": 5,
+          "wins": 6,
           "losses": 6,
           "ties": 0,
           "delta": -2
         },
         "john": {
-          "wins": 5,
+          "wins": 6,
           "losses": 6,
           "ties": 0,
           "delta": -2
         },
         "anthony": {
-          "wins": 6,
+          "wins": 7,
           "losses": 5,
           "ties": 0,
           "delta": -1
         },
         "dennis": {
           "wins": 6,
-          "losses": 5,
+          "losses": 6,
           "ties": 0,
-          "delta": -1
+          "delta": -2
         },
         "matt": {
-          "wins": 7,
+          "wins": 8,
           "losses": 4,
           "ties": 0,
           "delta": 0
         },
         "nick": {
-          "wins": 7,
+          "wins": 8,
           "losses": 4,
           "ties": 0,
           "delta": 0
         },
         "mark": {
-          "wins": 5,
+          "wins": 6,
           "losses": 6,
           "ties": 0,
           "delta": -2
         },
         "bill_m": {
-          "wins": 6,
+          "wins": 7,
           "losses": 5,
           "ties": 0,
           "delta": -1
         },
         "mikey_k": {
-          "wins": 5,
+          "wins": 6,
           "losses": 6,
           "ties": 0,
           "delta": -2
         },
         "owen": {
-          "wins": 4,
+          "wins": 5,
           "losses": 7,
           "ties": 0,
           "delta": -3
         },
         "bob": {
-          "wins": 7,
+          "wins": 8,
           "losses": 4,
           "ties": 0,
           "delta": 0
         },
         "kodi": {
-          "wins": 4,
+          "wins": 5,
           "losses": 7,
           "ties": 0,
           "delta": -3
@@ -857,72 +857,72 @@
       "mark": {
         "mikey_g": {
           "wins": 7,
-          "losses": 4,
+          "losses": 5,
           "ties": 0,
-          "delta": 3
+          "delta": 2
         },
         "john": {
-          "wins": 5,
+          "wins": 6,
           "losses": 6,
           "ties": 0,
           "delta": 1
         },
         "anthony": {
           "wins": 8,
-          "losses": 3,
-          "ties": 0,
-          "delta": 4
-        },
-        "dennis": {
-          "wins": 7,
           "losses": 4,
           "ties": 0,
           "delta": 3
         },
+        "dennis": {
+          "wins": 7,
+          "losses": 5,
+          "ties": 0,
+          "delta": 2
+        },
         "matt": {
-          "wins": 8,
+          "wins": 9,
           "losses": 3,
           "ties": 0,
           "delta": 4
         },
         "nick": {
-          "wins": 7,
+          "wins": 8,
           "losses": 4,
           "ties": 0,
           "delta": 3
         },
         "mark": {
-          "wins": 4,
+          "wins": 5,
           "losses": 7,
           "ties": 0,
           "delta": 0
         },
         "bill_m": {
           "wins": 5,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
-          "delta": 1
+          "delta": 0
         },
         "mikey_k": {
-          "wins": 9,
+          "wins": 10,
           "losses": 2,
           "ties": 0,
           "delta": 5
         },
         "owen": {
-          "wins": 7,
+          "wins": 8,
           "losses": 4,
           "ties": 0,
           "delta": 3
         },
         "bob": {
-          "wins": 6,
+          "wins": 7,
           "losses": 5,
           "ties": 0,
           "delta": 2
         },
         "kodi": {
-          "wins": 4,
+          "wins": 5,
           "losses": 7,
           "ties": 0,
           "delta": 0
@@ -931,73 +931,73 @@
       "bill_m": {
         "mikey_g": {
           "wins": 7,
-          "losses": 4,
+          "losses": 5,
           "ties": 0,
           "delta": 3
         },
         "john": {
-          "wins": 6,
+          "wins": 7,
           "losses": 5,
           "ties": 0,
-          "delta": 2
+          "delta": 3
         },
         "anthony": {
           "wins": 5,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
           "delta": 1
         },
         "dennis": {
           "wins": 4,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
           "delta": 0
         },
         "matt": {
-          "wins": 7,
+          "wins": 8,
           "losses": 4,
           "ties": 0,
-          "delta": 3
+          "delta": 4
         },
         "nick": {
-          "wins": 5,
+          "wins": 6,
           "losses": 6,
+          "ties": 0,
+          "delta": 2
+        },
+        "mark": {
+          "wins": 5,
+          "losses": 7,
           "ties": 0,
           "delta": 1
         },
-        "mark": {
-          "wins": 4,
-          "losses": 7,
-          "ties": 0,
-          "delta": 0
-        },
         "bill_m": {
           "wins": 4,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
           "delta": 0
         },
         "mikey_k": {
           "wins": 6,
-          "losses": 5,
+          "losses": 6,
           "ties": 0,
           "delta": 2
         },
         "owen": {
-          "wins": 6,
-          "losses": 5,
-          "ties": 0,
-          "delta": 2
-        },
-        "bob": {
           "wins": 7,
-          "losses": 4,
+          "losses": 5,
           "ties": 0,
           "delta": 3
         },
+        "bob": {
+          "wins": 8,
+          "losses": 4,
+          "ties": 0,
+          "delta": 4
+        },
         "kodi": {
           "wins": 4,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
           "delta": 0
         }
@@ -1005,73 +1005,73 @@
       "mikey_k": {
         "mikey_g": {
           "wins": 4,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
           "delta": 0
         },
         "john": {
           "wins": 5,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
           "delta": 1
         },
         "anthony": {
           "wins": 6,
-          "losses": 5,
+          "losses": 6,
           "ties": 0,
           "delta": 2
         },
         "dennis": {
           "wins": 5,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
           "delta": 1
         },
         "matt": {
           "wins": 6,
-          "losses": 5,
+          "losses": 6,
           "ties": 0,
           "delta": 2
         },
         "nick": {
-          "wins": 7,
+          "wins": 8,
           "losses": 4,
           "ties": 0,
-          "delta": 3
+          "delta": 4
         },
         "mark": {
           "wins": 4,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
           "delta": 0
         },
         "bill_m": {
           "wins": 2,
-          "losses": 9,
+          "losses": 10,
           "ties": 0,
           "delta": -2
         },
         "mikey_k": {
           "wins": 4,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
           "delta": 0
         },
         "owen": {
           "wins": 6,
-          "losses": 5,
+          "losses": 6,
           "ties": 0,
           "delta": 2
         },
         "bob": {
           "wins": 5,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
           "delta": 1
         },
         "kodi": {
           "wins": 3,
-          "losses": 8,
+          "losses": 9,
           "ties": 0,
           "delta": -1
         }
@@ -1079,73 +1079,73 @@
       "owen": {
         "mikey_g": {
           "wins": 5,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
           "delta": -3
         },
         "john": {
-          "wins": 4,
+          "wins": 5,
           "losses": 7,
           "ties": 0,
-          "delta": -4
+          "delta": -3
         },
         "anthony": {
           "wins": 6,
-          "losses": 5,
+          "losses": 6,
           "ties": 0,
           "delta": -2
         },
         "dennis": {
           "wins": 5,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
           "delta": -3
         },
         "matt": {
           "wins": 8,
-          "losses": 3,
+          "losses": 4,
           "ties": 0,
           "delta": 0
         },
         "nick": {
-          "wins": 7,
+          "wins": 8,
           "losses": 4,
           "ties": 0,
-          "delta": -1
+          "delta": 0
         },
         "mark": {
-          "wins": 5,
+          "wins": 6,
           "losses": 6,
           "ties": 0,
-          "delta": -3
+          "delta": -2
         },
         "bill_m": {
           "wins": 3,
-          "losses": 8,
+          "losses": 9,
           "ties": 0,
           "delta": -5
         },
         "mikey_k": {
           "wins": 5,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
           "delta": -3
         },
         "owen": {
           "wins": 8,
-          "losses": 3,
+          "losses": 4,
           "ties": 0,
           "delta": 0
         },
         "bob": {
           "wins": 4,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
           "delta": -4
         },
         "kodi": {
           "wins": 3,
-          "losses": 8,
+          "losses": 9,
           "ties": 0,
           "delta": -5
         }
@@ -1153,146 +1153,146 @@
       "bob": {
         "mikey_g": {
           "wins": 8,
-          "losses": 3,
+          "losses": 4,
           "ties": 0,
-          "delta": -2
+          "delta": -3
         },
         "john": {
-          "wins": 8,
+          "wins": 9,
           "losses": 3,
           "ties": 0,
           "delta": -2
         },
         "anthony": {
           "wins": 8,
-          "losses": 3,
+          "losses": 4,
           "ties": 0,
-          "delta": -2
+          "delta": -3
         },
         "dennis": {
           "wins": 10,
-          "losses": 1,
+          "losses": 2,
           "ties": 0,
-          "delta": 0
+          "delta": -1
         },
         "matt": {
-          "wins": 10,
+          "wins": 11,
           "losses": 1,
           "ties": 0,
           "delta": 0
         },
         "nick": {
-          "wins": 9,
+          "wins": 10,
           "losses": 2,
           "ties": 0,
           "delta": -1
         },
         "mark": {
-          "wins": 8,
+          "wins": 9,
           "losses": 3,
           "ties": 0,
           "delta": -2
         },
         "bill_m": {
           "wins": 8,
-          "losses": 3,
-          "ties": 0,
-          "delta": -2
-        },
-        "mikey_k": {
-          "wins": 7,
           "losses": 4,
           "ties": 0,
           "delta": -3
         },
+        "mikey_k": {
+          "wins": 7,
+          "losses": 5,
+          "ties": 0,
+          "delta": -4
+        },
         "owen": {
-          "wins": 11,
+          "wins": 12,
           "losses": 0,
           "ties": 0,
           "delta": 1
         },
         "bob": {
-          "wins": 10,
+          "wins": 11,
           "losses": 1,
           "ties": 0,
           "delta": 0
         },
         "kodi": {
           "wins": 7,
-          "losses": 4,
+          "losses": 5,
           "ties": 0,
-          "delta": -3
+          "delta": -4
         }
       },
       "kodi": {
         "mikey_g": {
           "wins": 5,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
-          "delta": 1
+          "delta": 0
         },
         "john": {
-          "wins": 7,
+          "wins": 8,
           "losses": 4,
           "ties": 0,
           "delta": 3
         },
         "anthony": {
           "wins": 4,
+          "losses": 8,
+          "ties": 0,
+          "delta": -1
+        },
+        "dennis": {
+          "wins": 5,
           "losses": 7,
           "ties": 0,
           "delta": 0
         },
-        "dennis": {
-          "wins": 5,
-          "losses": 6,
-          "ties": 0,
-          "delta": 1
-        },
         "matt": {
-          "wins": 8,
+          "wins": 9,
           "losses": 3,
           "ties": 0,
           "delta": 4
         },
         "nick": {
-          "wins": 6,
+          "wins": 7,
           "losses": 5,
           "ties": 0,
           "delta": 2
         },
         "mark": {
-          "wins": 6,
+          "wins": 7,
           "losses": 5,
           "ties": 0,
           "delta": 2
         },
         "bill_m": {
-          "wins": 4,
+          "wins": 5,
           "losses": 7,
           "ties": 0,
           "delta": 0
         },
         "mikey_k": {
-          "wins": 6,
+          "wins": 7,
           "losses": 5,
           "ties": 0,
           "delta": 2
         },
         "owen": {
-          "wins": 7,
+          "wins": 8,
           "losses": 4,
           "ties": 0,
           "delta": 3
         },
         "bob": {
-          "wins": 4,
+          "wins": 5,
           "losses": 7,
           "ties": 0,
           "delta": 0
         },
         "kodi": {
-          "wins": 4,
+          "wins": 5,
           "losses": 7,
           "ties": 0,
           "delta": 0

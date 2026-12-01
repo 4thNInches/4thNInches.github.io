@@ -469,8 +469,8 @@
   {
     "id": "best_season_record_0002",
     "category": "best_season_record",
-    "text": "In 2026, packerlove24 (Bob) went 10-1-0 — the 2nd-best regular-season mark this league has ever seen.",
-    "value": 0.9090909090909091,
+    "text": "In 2026, packerlove24 (Bob) went 11-1-0 — the 2nd-best regular-season mark this league has ever seen.",
+    "value": 0.9166666666666666,
     "season": 2026,
     "week": null,
     "round": null,
@@ -1554,8 +1554,8 @@
   {
     "id": "season_average_score_0012",
     "category": "season_average_score",
-    "text": "2026 regular-season scoring settled in at 133.27 points per team per week, league-wide.",
-    "value": 133.27,
+    "text": "2026 regular-season scoring settled in at 133.46 points per team per week, league-wide.",
+    "value": 133.46,
     "season": 2026,
     "week": null,
     "round": null,
@@ -1588,8 +1588,8 @@
   {
     "id": "career_wins_leaderboard_0001",
     "category": "career_wins_leaderboard",
-    "text": "Across 12 seasons in the league, Nick has piled up 100 career wins — most all-time.",
-    "value": 100,
+    "text": "Across 12 seasons in the league, Nick has piled up 101 career wins — most all-time.",
+    "value": 101,
     "season": null,
     "week": null,
     "round": null,
@@ -1600,8 +1600,8 @@
   {
     "id": "career_wins_leaderboard_0002",
     "category": "career_wins_leaderboard",
-    "text": "Mark is a career 87-72 across 12 seasons (137.92 PPG) — the 2nd-most wins in league history.",
-    "value": 87,
+    "text": "Mark is a career 88-72 across 12 seasons (137.96 PPG) — the 2nd-most wins in league history.",
+    "value": 88,
     "season": null,
     "week": null,
     "round": null,
@@ -1612,25 +1612,25 @@
   {
     "id": "career_wins_leaderboard_0003",
     "category": "career_wins_leaderboard",
-    "text": "Across 12 seasons in the league, Anthony has piled up 74 career wins — 3rd-most all-time.",
+    "text": "Across 12 seasons in the league, Bob has piled up 75 career wins — 3rd-most all-time.",
+    "value": 75,
+    "season": null,
+    "week": null,
+    "round": null,
+    "managers": [
+      "bob"
+    ]
+  },
+  {
+    "id": "career_wins_leaderboard_0004",
+    "category": "career_wins_leaderboard",
+    "text": "Anthony is a career 74-86 across 12 seasons (127.68 PPG) — the 4th-most wins in league history.",
     "value": 74,
     "season": null,
     "week": null,
     "round": null,
     "managers": [
       "anthony"
-    ]
-  },
-  {
-    "id": "career_wins_leaderboard_0004",
-    "category": "career_wins_leaderboard",
-    "text": "Bob is a career 74-85 across 12 seasons (131.09 PPG) — the 4th-most wins in league history.",
-    "value": 74,
-    "season": null,
-    "week": null,
-    "round": null,
-    "managers": [
-      "bob"
     ]
   },
   {
@@ -1672,8 +1672,8 @@
   {
     "id": "career_win_pct_leaderboard_0003",
     "category": "career_win_pct_leaderboard",
-    "text": "Nick carries a career 100-59 record (62.9%) across 12 seasons — the 3rd-best all-time win rate in league history (min. 3 seasons played).",
-    "value": 0.6289308176100629,
+    "text": "Nick carries a career 101-59 record (63.1%) across 12 seasons — the 3rd-best all-time win rate in league history (min. 3 seasons played).",
+    "value": 0.63125,
     "season": null,
     "week": null,
     "round": null,
@@ -1684,8 +1684,8 @@
   {
     "id": "career_win_pct_leaderboard_0004",
     "category": "career_win_pct_leaderboard",
-    "text": "Mikey G carries a career 24-15 record (61.5%) across 3 seasons — the 4th-best all-time win rate in league history (min. 3 seasons played).",
-    "value": 0.6153846153846154,
+    "text": "Mikey G carries a career 25-15 record (62.5%) across 3 seasons — the 4th-best all-time win rate in league history (min. 3 seasons played).",
+    "value": 0.625,
     "season": null,
     "week": null,
     "round": null,
@@ -1696,8 +1696,8 @@
   {
     "id": "career_win_pct_leaderboard_0005",
     "category": "career_win_pct_leaderboard",
-    "text": "Mark carries a career 87-72 record (54.7%) across 12 seasons — the 5th-best all-time win rate in league history (min. 3 seasons played).",
-    "value": 0.5471698113207547,
+    "text": "Mark carries a career 88-72 record (55.0%) across 12 seasons — the 5th-best all-time win rate in league history (min. 3 seasons played).",
+    "value": 0.55,
     "season": null,
     "week": null,
     "round": null,
@@ -3490,8 +3490,8 @@
   {
     "id": "head_to_head_record_0025",
     "category": "head_to_head_record",
-    "text": "Nick is a career 10-3 against Anthony, spanning 13 meetings.",
-    "value": 7,
+    "text": "Nick is a career 11-3 against Anthony, spanning 14 meetings.",
+    "value": 8,
     "season": null,
     "week": null,
     "round": null,
@@ -5193,8 +5193,8 @@
   {
     "id": "head_to_head_record_0061",
     "category": "head_to_head_record",
-    "text": "Bob leads the all-time series 8-6 over Owen (14 meetings and counting).",
-    "value": 2,
+    "text": "Bob leads the all-time series 9-6 over Owen (15 meetings and counting).",
+    "value": 3,
     "season": null,
     "week": null,
     "round": null,
@@ -10510,8 +10510,8 @@
   {
     "id": "head_to_head_record_0156",
     "category": "head_to_head_record",
-    "text": "Mikey G is a career 3-1 against Dennis, spanning 4 meetings.",
-    "value": 2,
+    "text": "Mikey G is a career 4-1 against Dennis, spanning 5 meetings.",
+    "value": 3,
     "season": null,
     "week": null,
     "round": null,
@@ -10549,10 +10549,10 @@
   {
     "id": "head_to_head_highest_combined_0103",
     "category": "head_to_head_highest_combined",
-    "text": "Dennis and Mikey G combined for 298.62 points in the regular season of 2025, Week 3 — their highest-scoring meeting ever.",
-    "value": 298.62,
-    "season": 2025,
-    "week": 3,
+    "text": "Dennis and Mikey G combined for 357.14 points in the regular season of 2026, Week 12 — their highest-scoring meeting ever.",
+    "value": 357.14,
+    "season": 2026,
+    "week": 12,
     "round": "regular_season",
     "managers": [
       "dennis",
@@ -10562,8 +10562,8 @@
   {
     "id": "head_to_head_never_playoffs_0052",
     "category": "head_to_head_never_playoffs",
-    "text": "Despite playing 4 times, Dennis and Mikey G have never crossed paths in the playoffs.",
-    "value": 4,
+    "text": "Despite playing 5 times, Dennis and Mikey G have never crossed paths in the playoffs.",
+    "value": 5,
     "season": null,
     "week": null,
     "round": null,
@@ -11108,8 +11108,8 @@
   {
     "id": "head_to_head_record_0167",
     "category": "head_to_head_record",
-    "text": "Mark is a career 2-0 against Mikey K, spanning 2 meetings.",
-    "value": 2,
+    "text": "Mark is a career 3-0 against Mikey K, spanning 3 meetings.",
+    "value": 3,
     "season": null,
     "week": null,
     "round": null,
@@ -11126,6 +11126,71 @@
     "season": 2025,
     "week": 10,
     "round": "regular_season",
+    "managers": [
+      "mark",
+      "mikey_k"
+    ]
+  },
+  {
+    "id": "head_to_head_closest_0110",
+    "category": "head_to_head_closest",
+    "text": "The closest game ever between Mark and Mikey K was a 41.96-point margin in the regular season of 2026, Week 12.",
+    "value": 41.96,
+    "season": 2026,
+    "week": 12,
+    "round": "regular_season",
+    "managers": [
+      "mark",
+      "mikey_k"
+    ]
+  },
+  {
+    "id": "head_to_head_highest_combined_0110",
+    "category": "head_to_head_highest_combined",
+    "text": "Mark and Mikey K combined for 307.94 points in the regular season of 2026, Week 10 — their highest-scoring meeting ever.",
+    "value": 307.94,
+    "season": 2026,
+    "week": 10,
+    "round": "regular_season",
+    "managers": [
+      "mark",
+      "mikey_k"
+    ]
+  },
+  {
+    "id": "head_to_head_never_playoffs_0057",
+    "category": "head_to_head_never_playoffs",
+    "text": "Despite playing 3 times, Mark and Mikey K have never crossed paths in the playoffs.",
+    "value": 3,
+    "season": null,
+    "week": null,
+    "round": null,
+    "managers": [
+      "mark",
+      "mikey_k"
+    ]
+  },
+  {
+    "id": "head_to_head_shutout_0007",
+    "category": "head_to_head_shutout",
+    "text": "Mark owns Mikey K outright: 3-0 all-time, no ties.",
+    "value": 3,
+    "season": null,
+    "week": null,
+    "round": null,
+    "managers": [
+      "mark",
+      "mikey_k"
+    ]
+  },
+  {
+    "id": "head_to_head_streak_0077",
+    "category": "head_to_head_streak",
+    "text": "Mark's longest winning streak against Mikey K sits at 3 games.",
+    "value": 3,
+    "season": null,
+    "week": null,
+    "round": null,
     "managers": [
       "mark",
       "mikey_k"
@@ -11186,8 +11251,8 @@
   {
     "id": "head_to_head_record_0170",
     "category": "head_to_head_record",
-    "text": "Bill M leads the all-time series 1-0 over Kodi (1 meeting and counting).",
-    "value": 1,
+    "text": "Bill M and Kodi are dead even, 1-1, across 2 all-time meetings — as balanced a rivalry as this league has.",
+    "value": 0,
     "season": null,
     "week": null,
     "round": null,
@@ -11212,7 +11277,7 @@
   {
     "id": "head_to_head_record_0171",
     "category": "head_to_head_record",
-    "text": "Dennis is a career 3-0 against Mikey K, spanning 3 meetings.",
+    "text": "Dennis leads the all-time series 3-0 over Mikey K (3 meetings and counting).",
     "value": 3,
     "season": null,
     "week": null,
@@ -11236,7 +11301,7 @@
     ]
   },
   {
-    "id": "head_to_head_closest_0110",
+    "id": "head_to_head_closest_0111",
     "category": "head_to_head_closest",
     "text": "The closest game ever between Dennis and Mikey K was a 29.16-point margin in the regular season of 2026, Week 11.",
     "value": 29.16,
@@ -11249,7 +11314,7 @@
     ]
   },
   {
-    "id": "head_to_head_highest_combined_0110",
+    "id": "head_to_head_highest_combined_0111",
     "category": "head_to_head_highest_combined",
     "text": "Dennis and Mikey K combined for 262.16 points in the regular season of 2026, Week 11 — their highest-scoring meeting ever.",
     "value": 262.16,
@@ -11262,7 +11327,7 @@
     ]
   },
   {
-    "id": "head_to_head_never_playoffs_0057",
+    "id": "head_to_head_never_playoffs_0058",
     "category": "head_to_head_never_playoffs",
     "text": "Despite playing 3 times, Dennis and Mikey K have never crossed paths in the playoffs.",
     "value": 3,
@@ -11275,9 +11340,9 @@
     ]
   },
   {
-    "id": "head_to_head_shutout_0007",
+    "id": "head_to_head_shutout_0008",
     "category": "head_to_head_shutout",
-    "text": "Dennis owns Mikey K outright: 3-0 all-time, no ties.",
+    "text": "Mikey K is winless against Dennis, 0-3 across their history.",
     "value": 3,
     "season": null,
     "week": null,
@@ -11288,7 +11353,7 @@
     ]
   },
   {
-    "id": "head_to_head_streak_0077",
+    "id": "head_to_head_streak_0078",
     "category": "head_to_head_streak",
     "text": "Dennis's longest winning streak against Mikey K sits at 3 games.",
     "value": 3,
@@ -11381,7 +11446,7 @@
   {
     "id": "head_to_head_record_0175",
     "category": "head_to_head_record",
-    "text": "Mikey K is a career 1-0 against Bob, spanning 1 meeting.",
+    "text": "Mikey K leads the all-time series 1-0 over Bob (1 meeting and counting).",
     "value": 1,
     "season": null,
     "week": null,
@@ -11431,7 +11496,7 @@
     ]
   },
   {
-    "id": "head_to_head_closest_0111",
+    "id": "head_to_head_closest_0112",
     "category": "head_to_head_closest",
     "text": "The closest game ever between John and Mikey K was a 14.62-point margin in the regular season of 2025, Week 4.",
     "value": 14.62,
@@ -11444,7 +11509,7 @@
     ]
   },
   {
-    "id": "head_to_head_highest_combined_0111",
+    "id": "head_to_head_highest_combined_0112",
     "category": "head_to_head_highest_combined",
     "text": "John and Mikey K combined for 296.74 points in the regular season of 2025, Week 4 — their highest-scoring meeting ever.",
     "value": 296.74,
@@ -11457,7 +11522,7 @@
     ]
   },
   {
-    "id": "head_to_head_never_playoffs_0058",
+    "id": "head_to_head_never_playoffs_0059",
     "category": "head_to_head_never_playoffs",
     "text": "Despite playing 4 times, John and Mikey K have never crossed paths in the playoffs.",
     "value": 4,
@@ -11498,7 +11563,7 @@
   {
     "id": "head_to_head_record_0178",
     "category": "head_to_head_record",
-    "text": "Mikey G leads the all-time series 3-0 over Mikey K (3 meetings and counting).",
+    "text": "Mikey G is a career 3-0 against Mikey K, spanning 3 meetings.",
     "value": 3,
     "season": null,
     "week": null,
@@ -11522,7 +11587,7 @@
     ]
   },
   {
-    "id": "head_to_head_closest_0112",
+    "id": "head_to_head_closest_0113",
     "category": "head_to_head_closest",
     "text": "The closest game ever between Mikey G and Mikey K was a 6.60-point margin in the regular season of 2026, Week 4.",
     "value": 6.6,
@@ -11535,7 +11600,7 @@
     ]
   },
   {
-    "id": "head_to_head_highest_combined_0112",
+    "id": "head_to_head_highest_combined_0113",
     "category": "head_to_head_highest_combined",
     "text": "Mikey G and Mikey K combined for 283.56 points in the regular season of 2025, Week 7 — their highest-scoring meeting ever.",
     "value": 283.56,
@@ -11548,7 +11613,7 @@
     ]
   },
   {
-    "id": "head_to_head_never_playoffs_0059",
+    "id": "head_to_head_never_playoffs_0060",
     "category": "head_to_head_never_playoffs",
     "text": "Despite playing 3 times, Mikey G and Mikey K have never crossed paths in the playoffs.",
     "value": 3,
@@ -11561,7 +11626,7 @@
     ]
   },
   {
-    "id": "head_to_head_shutout_0008",
+    "id": "head_to_head_shutout_0009",
     "category": "head_to_head_shutout",
     "text": "Mikey K is winless against Mikey G, 0-3 across their history.",
     "value": 3,
@@ -11574,9 +11639,9 @@
     ]
   },
   {
-    "id": "head_to_head_streak_0078",
+    "id": "head_to_head_streak_0079",
     "category": "head_to_head_streak",
-    "text": "Mikey G's longest winning streak against Mikey K sits at 3 games.",
+    "text": "Mikey G has strung together as many as 3 straight wins against Mikey K.",
     "value": 3,
     "season": null,
     "week": null,
@@ -11589,7 +11654,7 @@
   {
     "id": "head_to_head_record_0179",
     "category": "head_to_head_record",
-    "text": "Matt leads the all-time series 2-0 over Mikey K (2 meetings and counting).",
+    "text": "Matt is a career 2-0 against Mikey K, spanning 2 meetings.",
     "value": 2,
     "season": null,
     "week": null,
@@ -11615,7 +11680,7 @@
   {
     "id": "head_to_head_record_0180",
     "category": "head_to_head_record",
-    "text": "Kodi is a career 2-1 against Mikey K, spanning 3 meetings.",
+    "text": "Kodi leads the all-time series 2-1 over Mikey K (3 meetings and counting).",
     "value": 1,
     "season": null,
     "week": null,
@@ -11639,7 +11704,7 @@
     ]
   },
   {
-    "id": "head_to_head_closest_0113",
+    "id": "head_to_head_closest_0114",
     "category": "head_to_head_closest",
     "text": "The closest game ever between Kodi and Mikey K was a 3.74-point margin in the regular season of 2026, Week 2.",
     "value": 3.74,
@@ -11652,7 +11717,7 @@
     ]
   },
   {
-    "id": "head_to_head_highest_combined_0113",
+    "id": "head_to_head_highest_combined_0114",
     "category": "head_to_head_highest_combined",
     "text": "Kodi and Mikey K combined for 312.44 points in the regular season of 2026, Week 7 — their highest-scoring meeting ever.",
     "value": 312.44,
@@ -11665,7 +11730,7 @@
     ]
   },
   {
-    "id": "head_to_head_never_playoffs_0060",
+    "id": "head_to_head_never_playoffs_0061",
     "category": "head_to_head_never_playoffs",
     "text": "Despite playing 3 times, Kodi and Mikey K have never crossed paths in the playoffs.",
     "value": 3,
@@ -11730,7 +11795,7 @@
     ]
   },
   {
-    "id": "head_to_head_closest_0114",
+    "id": "head_to_head_closest_0115",
     "category": "head_to_head_closest",
     "text": "The closest game ever between Anthony and Kodi was a 20.52-point margin in the regular season of 2025, Week 14.",
     "value": 20.52,
@@ -11743,7 +11808,7 @@
     ]
   },
   {
-    "id": "head_to_head_highest_combined_0114",
+    "id": "head_to_head_highest_combined_0115",
     "category": "head_to_head_highest_combined",
     "text": "Anthony and Kodi combined for 341.26 points in the regular season of 2025, Week 2 — their highest-scoring meeting ever.",
     "value": 341.26,
@@ -11756,7 +11821,7 @@
     ]
   },
   {
-    "id": "head_to_head_never_playoffs_0061",
+    "id": "head_to_head_never_playoffs_0062",
     "category": "head_to_head_never_playoffs",
     "text": "Despite playing 3 times, Anthony and Kodi have never crossed paths in the playoffs.",
     "value": 3,
@@ -11769,9 +11834,9 @@
     ]
   },
   {
-    "id": "head_to_head_shutout_0009",
+    "id": "head_to_head_shutout_0010",
     "category": "head_to_head_shutout",
-    "text": "Anthony owns Kodi outright: 3-0 all-time, no ties.",
+    "text": "Kodi is winless against Anthony, 0-3 across their history.",
     "value": 3,
     "season": null,
     "week": null,
@@ -11782,9 +11847,9 @@
     ]
   },
   {
-    "id": "head_to_head_streak_0079",
+    "id": "head_to_head_streak_0080",
     "category": "head_to_head_streak",
-    "text": "Anthony's longest winning streak against Kodi sits at 3 games.",
+    "text": "Anthony has strung together as many as 3 straight wins against Kodi.",
     "value": 3,
     "season": null,
     "week": null,
@@ -11821,7 +11886,7 @@
     ]
   },
   {
-    "id": "head_to_head_closest_0115",
+    "id": "head_to_head_closest_0116",
     "category": "head_to_head_closest",
     "text": "The closest game ever between Anthony and Matt was a 9.64-point margin in the regular season of 2025, Week 6.",
     "value": 9.64,
@@ -11834,7 +11899,7 @@
     ]
   },
   {
-    "id": "head_to_head_highest_combined_0115",
+    "id": "head_to_head_highest_combined_0116",
     "category": "head_to_head_highest_combined",
     "text": "Anthony and Matt combined for 240.78 points in the regular season of 2025, Week 12 — their highest-scoring meeting ever.",
     "value": 240.78,
@@ -11847,7 +11912,7 @@
     ]
   },
   {
-    "id": "head_to_head_never_playoffs_0062",
+    "id": "head_to_head_never_playoffs_0063",
     "category": "head_to_head_never_playoffs",
     "text": "Despite playing 4 times, Anthony and Matt have never crossed paths in the playoffs.",
     "value": 4,
@@ -11860,7 +11925,7 @@
     ]
   },
   {
-    "id": "head_to_head_streak_0080",
+    "id": "head_to_head_streak_0081",
     "category": "head_to_head_streak",
     "text": "Matt has strung together as many as 3 straight wins against Anthony.",
     "value": 3,
@@ -11901,7 +11966,7 @@
   {
     "id": "head_to_head_record_0185",
     "category": "head_to_head_record",
-    "text": "Nick leads the all-time series 2-0 over Kodi (2 meetings and counting).",
+    "text": "Nick is a career 2-0 against Kodi, spanning 2 meetings.",
     "value": 2,
     "season": null,
     "week": null,
@@ -11927,7 +11992,7 @@
   {
     "id": "head_to_head_record_0186",
     "category": "head_to_head_record",
-    "text": "Bob is a career 3-0 against Kodi, spanning 3 meetings.",
+    "text": "Bob leads the all-time series 3-0 over Kodi (3 meetings and counting).",
     "value": 3,
     "season": null,
     "week": null,
@@ -11951,7 +12016,7 @@
     ]
   },
   {
-    "id": "head_to_head_closest_0116",
+    "id": "head_to_head_closest_0117",
     "category": "head_to_head_closest",
     "text": "The closest game ever between Bob and Kodi was a 6.98-point margin in the regular season of 2026, Week 6.",
     "value": 6.98,
@@ -11964,7 +12029,7 @@
     ]
   },
   {
-    "id": "head_to_head_highest_combined_0116",
+    "id": "head_to_head_highest_combined_0117",
     "category": "head_to_head_highest_combined",
     "text": "Bob and Kodi combined for 314.16 points in the regular season of 2025, Week 4 — their highest-scoring meeting ever.",
     "value": 314.16,
@@ -11977,7 +12042,7 @@
     ]
   },
   {
-    "id": "head_to_head_never_playoffs_0063",
+    "id": "head_to_head_never_playoffs_0064",
     "category": "head_to_head_never_playoffs",
     "text": "Despite playing 3 times, Bob and Kodi have never crossed paths in the playoffs.",
     "value": 3,
@@ -11990,9 +12055,9 @@
     ]
   },
   {
-    "id": "head_to_head_shutout_0010",
+    "id": "head_to_head_shutout_0011",
     "category": "head_to_head_shutout",
-    "text": "Bob owns Kodi outright: 3-0 all-time, no ties.",
+    "text": "Kodi is winless against Bob, 0-3 across their history.",
     "value": 3,
     "season": null,
     "week": null,
@@ -12003,9 +12068,9 @@
     ]
   },
   {
-    "id": "head_to_head_streak_0081",
+    "id": "head_to_head_streak_0082",
     "category": "head_to_head_streak",
-    "text": "Bob's longest winning streak against Kodi sits at 3 games.",
+    "text": "Bob has strung together as many as 3 straight wins against Kodi.",
     "value": 3,
     "season": null,
     "week": null,
@@ -12044,7 +12109,7 @@
   {
     "id": "head_to_head_record_0188",
     "category": "head_to_head_record",
-    "text": "Kodi leads the all-time series 2-1 over Matt (3 meetings and counting).",
+    "text": "Kodi is a career 2-1 against Matt, spanning 3 meetings.",
     "value": 1,
     "season": null,
     "week": null,
@@ -12068,7 +12133,7 @@
     ]
   },
   {
-    "id": "head_to_head_closest_0117",
+    "id": "head_to_head_closest_0118",
     "category": "head_to_head_closest",
     "text": "The closest game ever between Kodi and Matt was a 74.56-point margin in the regular season of 2025, Week 3.",
     "value": 74.56,
@@ -12081,7 +12146,7 @@
     ]
   },
   {
-    "id": "head_to_head_highest_combined_0117",
+    "id": "head_to_head_highest_combined_0118",
     "category": "head_to_head_highest_combined",
     "text": "Kodi and Matt combined for 287.06 points in the regular season of 2026, Week 10 — their highest-scoring meeting ever.",
     "value": 287.06,
@@ -12094,7 +12159,7 @@
     ]
   },
   {
-    "id": "head_to_head_never_playoffs_0064",
+    "id": "head_to_head_never_playoffs_0065",
     "category": "head_to_head_never_playoffs",
     "text": "Despite playing 3 times, Kodi and Matt have never crossed paths in the playoffs.",
     "value": 3,
@@ -12109,7 +12174,7 @@
   {
     "id": "head_to_head_record_0189",
     "category": "head_to_head_record",
-    "text": "Mikey G is a career 2-0 against Kodi, spanning 2 meetings.",
+    "text": "Mikey G leads the all-time series 2-0 over Kodi (2 meetings and counting).",
     "value": 2,
     "season": null,
     "week": null,
@@ -12161,7 +12226,7 @@
   {
     "id": "head_to_head_record_0191",
     "category": "head_to_head_record",
-    "text": "Kodi leads the all-time series 2-0 over John (2 meetings and counting).",
+    "text": "Kodi is a career 2-0 against John, spanning 2 meetings.",
     "value": 2,
     "season": null,
     "week": null,
@@ -12187,8 +12252,8 @@
   {
     "id": "head_to_head_record_0192",
     "category": "head_to_head_record",
-    "text": "John is a career 1-0 against Matt, spanning 1 meeting.",
-    "value": 1,
+    "text": "John leads the all-time series 2-0 over Matt (2 meetings and counting).",
+    "value": 2,
     "season": null,
     "week": null,
     "round": null,
@@ -12239,7 +12304,7 @@
   {
     "id": "head_to_head_record_0194",
     "category": "head_to_head_record",
-    "text": "Mikey G leads the all-time series 2-1 over Matt (3 meetings and counting).",
+    "text": "Mikey G is a career 2-1 against Matt, spanning 3 meetings.",
     "value": 1,
     "season": null,
     "week": null,
@@ -12263,7 +12328,7 @@
     ]
   },
   {
-    "id": "head_to_head_closest_0118",
+    "id": "head_to_head_closest_0119",
     "category": "head_to_head_closest",
     "text": "The closest game ever between Matt and Mikey G was a 0.22-point margin in the regular season of 2025, Week 9.",
     "value": 0.22,
@@ -12276,7 +12341,7 @@
     ]
   },
   {
-    "id": "head_to_head_highest_combined_0118",
+    "id": "head_to_head_highest_combined_0119",
     "category": "head_to_head_highest_combined",
     "text": "Matt and Mikey G combined for 287.02 points in the regular season of 2025, Week 9 — their highest-scoring meeting ever.",
     "value": 287.02,
@@ -12289,7 +12354,7 @@
     ]
   },
   {
-    "id": "head_to_head_never_playoffs_0065",
+    "id": "head_to_head_never_playoffs_0066",
     "category": "head_to_head_never_playoffs",
     "text": "Despite playing 3 times, Matt and Mikey G have never crossed paths in the playoffs.",
     "value": 3,
@@ -12330,7 +12395,7 @@
   {
     "id": "most_played_rivalry_0003",
     "category": "most_played_rivalry",
-    "text": "Mark vs Nick is the 3rd-most-played rivalry in league history — 17 all-time meetings.",
+    "text": "Few matchups have run it back as often as Mark and Nick: 17 meetings and counting, 3rd-most in league history.",
     "value": 17,
     "season": null,
     "week": null,
@@ -12356,7 +12421,7 @@
   {
     "id": "most_played_rivalry_0005",
     "category": "most_played_rivalry",
-    "text": "Few matchups have run it back as often as Bob and Nick: 16 meetings and counting, 5th-most in league history.",
+    "text": "Bob vs Nick is the 5th-most-played rivalry in league history — 16 all-time meetings.",
     "value": 16,
     "season": null,
     "week": null,
@@ -12369,7 +12434,7 @@
   {
     "id": "seed_champion_history_0001",
     "category": "seed_champion_history",
-    "text": "The #1 seed has won the championship 4 times in league history (2017, 2022, 2023, 2025).",
+    "text": "#1 seeds are 4-for-11 in championships won (2017, 2022, 2023, 2025).",
     "value": 4,
     "season": null,
     "week": null,
@@ -12399,7 +12464,7 @@
   {
     "id": "seed_champion_history_0004",
     "category": "seed_champion_history",
-    "text": "#4 seeds are 2-for-11 in championships won (2016, 2021).",
+    "text": "The #4 seed has won the championship 2 times in league history (2016, 2021).",
     "value": 2,
     "season": null,
     "week": null,
@@ -12837,19 +12902,7 @@
   {
     "id": "luckiest_season_0003",
     "category": "luckiest_season",
-    "text": "Newman’s Owen went 8-3-0 in 2026 despite an expected record of just 5.0 wins by scoring alone — the 3rd-luckiest season (by X-Win) in league history.",
-    "value": 3.000000000000001,
-    "season": 2026,
-    "week": null,
-    "round": null,
-    "managers": [
-      "owen"
-    ]
-  },
-  {
-    "id": "luckiest_season_0004",
-    "category": "luckiest_season",
-    "text": "Monger (Brian) went 9-4-0 in 2018 despite an expected record of just 6.2 wins by scoring alone — the 4th-luckiest season (by X-Win) in league history.",
+    "text": "Monger (Brian) went 9-4-0 in 2018 despite an expected record of just 6.2 wins by scoring alone — the 3rd-luckiest season (by X-Win) in league history.",
     "value": 2.8181818181818183,
     "season": 2018,
     "week": null,
@@ -12859,15 +12912,27 @@
     ]
   },
   {
-    "id": "luckiest_season_0005",
+    "id": "luckiest_season_0004",
     "category": "luckiest_season",
-    "text": "Free Radicals (Pat) went 10-4-0 in 2021 despite an expected record of just 7.2 wins by scoring alone — the 5th-luckiest season (by X-Win) in league history.",
+    "text": "Free Radicals (Pat) went 10-4-0 in 2021 despite an expected record of just 7.2 wins by scoring alone — the 4th-luckiest season (by X-Win) in league history.",
     "value": 2.8181818181818183,
     "season": 2021,
     "week": null,
     "round": null,
     "managers": [
       "pat"
+    ]
+  },
+  {
+    "id": "luckiest_season_0005",
+    "category": "luckiest_season",
+    "text": "Newman’s Owen went 8-4-0 in 2026 despite an expected record of just 5.3 wins by scoring alone — the 5th-luckiest season (by X-Win) in league history.",
+    "value": 2.7272727272727284,
+    "season": 2026,
+    "week": null,
+    "round": null,
+    "managers": [
+      "owen"
     ]
   },
   {

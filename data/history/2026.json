@@ -4,11 +4,11 @@
   "teams": {
     "1": {
       "team_name": "Supernova Takeover",
-      "wins": 6,
+      "wins": 7,
       "losses": 5,
       "ties": 0,
-      "points_for": 1493.78,
-      "points_against": 1451.8,
+      "points_for": 1697.2,
+      "points_against": 1605.52,
       "schedule": [
         {
           "week": 1,
@@ -97,16 +97,24 @@
           "my_score": 118.3,
           "opp_score": 139.1,
           "result": "Loss"
+        },
+        {
+          "week": 12,
+          "opponent_team_id": 4,
+          "opponent_name": "Big Dumb Sports",
+          "my_score": 203.42,
+          "opp_score": 153.72,
+          "result": "Win"
         }
       ]
     },
     "2": {
       "team_name": "Chig-a-Doodle-Doo",
-      "wins": 4,
+      "wins": 5,
       "losses": 7,
       "ties": 0,
-      "points_for": 1417.4,
-      "points_against": 1527.54,
+      "points_for": 1536.22,
+      "points_against": 1640.78,
       "schedule": [
         {
           "week": 1,
@@ -195,16 +203,24 @@
           "my_score": 131.54,
           "opp_score": 137.4,
           "result": "Loss"
+        },
+        {
+          "week": 12,
+          "opponent_team_id": 5,
+          "opponent_name": "theMadgician",
+          "my_score": 118.82,
+          "opp_score": 113.24,
+          "result": "Win"
         }
       ]
     },
     "3": {
       "team_name": "Tanner Time",
       "wins": 2,
-      "losses": 9,
+      "losses": 10,
       "ties": 0,
-      "points_for": 1106.02,
-      "points_against": 1393.14,
+      "points_for": 1179.88,
+      "points_against": 1570.86,
       "schedule": [
         {
           "week": 1,
@@ -293,16 +309,24 @@
           "my_score": 81.7,
           "opp_score": 161.76,
           "result": "Loss"
+        },
+        {
+          "week": 12,
+          "opponent_team_id": 6,
+          "opponent_name": "Jake From State Farm",
+          "my_score": 73.86,
+          "opp_score": 177.72,
+          "result": "Loss"
         }
       ]
     },
     "4": {
       "team_name": "Big Dumb Sports",
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "points_for": 1407.26,
-      "points_against": 1491.98,
+      "points_for": 1560.98,
+      "points_against": 1695.4,
       "schedule": [
         {
           "week": 1,
@@ -391,16 +415,24 @@
           "my_score": 145.66,
           "opp_score": 116.5,
           "result": "Win"
+        },
+        {
+          "week": 12,
+          "opponent_team_id": 1,
+          "opponent_name": "Supernova Takeover",
+          "my_score": 153.72,
+          "opp_score": 203.42,
+          "result": "Loss"
         }
       ]
     },
     "5": {
       "team_name": "theMadgician",
       "wins": 9,
-      "losses": 2,
+      "losses": 3,
       "ties": 0,
-      "points_for": 1580.86,
-      "points_against": 1271.48,
+      "points_for": 1694.1,
+      "points_against": 1390.3,
       "schedule": [
         {
           "week": 1,
@@ -489,16 +521,24 @@
           "my_score": 97.76,
           "opp_score": 118.94,
           "result": "Loss"
+        },
+        {
+          "week": 12,
+          "opponent_team_id": 2,
+          "opponent_name": "Chig-a-Doodle-Doo",
+          "my_score": 113.24,
+          "opp_score": 118.82,
+          "result": "Loss"
         }
       ]
     },
     "6": {
       "team_name": "Jake From State Farm",
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
       "ties": 0,
-      "points_for": 1419.32,
-      "points_against": 1397.0,
+      "points_for": 1597.04,
+      "points_against": 1470.86,
       "schedule": [
         {
           "week": 1,
@@ -587,16 +627,24 @@
           "my_score": 136.22,
           "opp_score": 105.86,
           "result": "Win"
+        },
+        {
+          "week": 12,
+          "opponent_team_id": 3,
+          "opponent_name": "Tanner Time",
+          "my_score": 177.72,
+          "opp_score": 73.86,
+          "result": "Win"
         }
       ]
     },
     "7": {
       "team_name": "Supernovas",
-      "wins": 4,
+      "wins": 5,
       "losses": 7,
       "ties": 0,
-      "points_for": 1596.36,
-      "points_against": 1553.78,
+      "points_for": 1742.16,
+      "points_against": 1657.62,
       "schedule": [
         {
           "week": 1,
@@ -685,16 +733,24 @@
           "my_score": 161.76,
           "opp_score": 81.7,
           "result": "Win"
+        },
+        {
+          "week": 12,
+          "opponent_team_id": 9,
+          "opponent_name": "ROK Navy's Finest",
+          "my_score": 145.8,
+          "opp_score": 103.84,
+          "result": "Win"
         }
       ]
     },
     "8": {
       "team_name": "Bandits",
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "points_for": 1468.04,
-      "points_against": 1584.82,
+      "points_for": 1610.98,
+      "points_against": 1736.38,
       "schedule": [
         {
           "week": 1,
@@ -783,16 +839,24 @@
           "my_score": 139.1,
           "opp_score": 118.3,
           "result": "Win"
+        },
+        {
+          "week": 12,
+          "opponent_team_id": 12,
+          "opponent_name": "VRDNO",
+          "my_score": 142.94,
+          "opp_score": 151.56,
+          "result": "Loss"
         }
       ]
     },
     "9": {
       "team_name": "ROK Navy's Finest",
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "points_for": 1432.04,
-      "points_against": 1475.26,
+      "points_for": 1535.88,
+      "points_against": 1621.06,
       "schedule": [
         {
           "week": 1,
@@ -881,16 +945,24 @@
           "my_score": 116.5,
           "opp_score": 145.66,
           "result": "Loss"
+        },
+        {
+          "week": 12,
+          "opponent_team_id": 7,
+          "opponent_name": "Supernovas",
+          "my_score": 103.84,
+          "opp_score": 145.8,
+          "result": "Loss"
         }
       ]
     },
     "10": {
       "team_name": "Newman\u2019s Owen",
       "wins": 8,
-      "losses": 3,
+      "losses": 4,
       "ties": 0,
-      "points_for": 1415.32,
-      "points_against": 1399.02,
+      "points_for": 1531.62,
+      "points_against": 1524.66,
       "schedule": [
         {
           "week": 1,
@@ -979,16 +1051,24 @@
           "my_score": 118.94,
           "opp_score": 97.76,
           "result": "Win"
+        },
+        {
+          "week": 12,
+          "opponent_team_id": 11,
+          "opponent_name": "packerlove24",
+          "my_score": 116.3,
+          "opp_score": 125.64,
+          "result": "Loss"
         }
       ]
     },
     "11": {
       "team_name": "packerlove24",
-      "wins": 10,
+      "wins": 11,
       "losses": 1,
       "ties": 0,
-      "points_for": 1716.02,
-      "points_against": 1370.44,
+      "points_for": 1841.66,
+      "points_against": 1486.74,
       "schedule": [
         {
           "week": 1,
@@ -1077,16 +1157,24 @@
           "my_score": 137.4,
           "opp_score": 131.54,
           "result": "Win"
+        },
+        {
+          "week": 12,
+          "opponent_team_id": 10,
+          "opponent_name": "Newman\u2019s Owen",
+          "my_score": 125.64,
+          "opp_score": 116.3,
+          "result": "Win"
         }
       ]
     },
     "12": {
       "team_name": "VRDNO",
-      "wins": 4,
+      "wins": 5,
       "losses": 7,
       "ties": 0,
-      "points_for": 1539.36,
-      "points_against": 1675.52,
+      "points_for": 1690.92,
+      "points_against": 1818.46,
       "schedule": [
         {
           "week": 1,
@@ -1175,6 +1263,14 @@
           "my_score": 105.86,
           "opp_score": 136.22,
           "result": "Loss"
+        },
+        {
+          "week": 12,
+          "opponent_team_id": 8,
+          "opponent_name": "Bandits",
+          "my_score": 151.56,
+          "opp_score": 142.94,
+          "result": "Win"
         }
       ]
     }
