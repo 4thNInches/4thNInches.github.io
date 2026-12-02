@@ -1,7 +1,147 @@
 {
-  "generated_at": "2026-12-01T15:38:35.242315+00:00",
+  "generated_at": "2026-12-02T13:45:17.132549+00:00",
   "window_days": 7,
   "items": [
+    {
+      "type": "waiver_move",
+      "transaction_id": "1433840262051819520",
+      "timestamp": 1796216667238,
+      "manager_id": "mikey_g",
+      "team_name": "Supernova Takeover",
+      "added": {
+        "player_id": "PHI",
+        "name": "PHI",
+        "position": "DEF"
+      },
+      "dropped": {
+        "player_id": "DAL",
+        "name": "DAL",
+        "position": "DEF"
+      },
+      "faab": null,
+      "remark": "streamer"
+    },
+    {
+      "type": "waiver_move",
+      "transaction_id": "1433779637736964096",
+      "timestamp": 1796202213275,
+      "manager_id": "bill_m",
+      "team_name": "Bandits",
+      "added": {
+        "player_id": "11603",
+        "name": "AJ Barner",
+        "position": "TE"
+      },
+      "dropped": {
+        "player_id": "9482",
+        "name": "Michael Mayer",
+        "position": "TE"
+      },
+      "faab": null,
+      "remark": null
+    },
+    {
+      "type": "waiver_move",
+      "transaction_id": "1433675769069965312",
+      "timestamp": 1796199303375,
+      "manager_id": "matt",
+      "team_name": "theMadgician",
+      "added": {
+        "player_id": "7553",
+        "name": "Kyle Pitts Sr.",
+        "position": "TE"
+      },
+      "dropped": null,
+      "faab": 6,
+      "remark": null
+    },
+    {
+      "type": "waiver_move",
+      "transaction_id": "1433675720621580288",
+      "timestamp": 1796199303375,
+      "manager_id": "matt",
+      "team_name": "theMadgician",
+      "added": {
+        "player_id": "BUF",
+        "name": "BUF",
+        "position": "DEF"
+      },
+      "dropped": {
+        "player_id": "NYG",
+        "name": "NYG",
+        "position": "DEF"
+      },
+      "faab": 4,
+      "remark": null
+    },
+    {
+      "type": "waiver_move",
+      "transaction_id": "1433654405395132416",
+      "timestamp": 1796199303375,
+      "manager_id": "nick",
+      "team_name": "Jake From State Farm",
+      "added": {
+        "player_id": "11557",
+        "name": "Joe Milton",
+        "position": "QB"
+      },
+      "dropped": null,
+      "faab": 0,
+      "remark": null
+    },
+    {
+      "type": "waiver_move",
+      "transaction_id": "1433552568151212032",
+      "timestamp": 1796199303375,
+      "manager_id": "owen",
+      "team_name": "Newman’s Owen",
+      "added": {
+        "player_id": "6783",
+        "name": "Jerry Jeudy",
+        "position": "WR"
+      },
+      "dropped": null,
+      "faab": 3,
+      "remark": "depth"
+    },
+    {
+      "type": "waiver_move",
+      "transaction_id": "1433301689854623744",
+      "timestamp": 1796199303375,
+      "manager_id": "bill_m",
+      "team_name": "Bandits",
+      "added": {
+        "player_id": "11834",
+        "name": "Devaughn Vele",
+        "position": "WR"
+      },
+      "dropped": {
+        "player_id": "11610",
+        "name": "Malik Washington",
+        "position": "WR"
+      },
+      "faab": 2,
+      "remark": null
+    },
+    {
+      "type": "waiver_move",
+      "transaction_id": "1432965661860069376",
+      "timestamp": 1796199303375,
+      "manager_id": "bill_m",
+      "team_name": "Bandits",
+      "added": {
+        "player_id": "9482",
+        "name": "Michael Mayer",
+        "position": "TE"
+      },
+      "dropped": {
+        "player_id": "4066",
+        "name": "Evan Engram",
+        "position": "TE"
+      },
+      "faab": 3,
+      "remark": "depth"
+    },
     {
       "type": "waiver_move",
       "transaction_id": "1432920963112001536",
@@ -183,173 +323,6 @@
       },
       "faab": null,
       "remark": "streamer"
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1431178770143809536",
-      "timestamp": 1795594451402,
-      "manager_id": "owen",
-      "team_name": "Newman’s Owen",
-      "added": {
-        "player_id": "6083",
-        "name": "Matt Gay",
-        "position": "K"
-      },
-      "dropped": {
-        "player_id": "12487",
-        "name": "Terrance Ferguson",
-        "position": "TE"
-      },
-      "faab": 0,
-      "remark": "streamer"
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1431175351752491008",
-      "timestamp": 1795594451402,
-      "manager_id": "mark",
-      "team_name": "Supernovas",
-      "added": {
-        "player_id": "SEA",
-        "name": "SEA",
-        "position": "DEF"
-      },
-      "dropped": {
-        "player_id": "11646",
-        "name": "Jalen Coker",
-        "position": "WR"
-      },
-      "faab": 7,
-      "remark": "depth"
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1431174900059480064",
-      "timestamp": 1795594451402,
-      "manager_id": "mark",
-      "team_name": "Supernovas",
-      "added": {
-        "player_id": "5119",
-        "name": "Jason Sanders",
-        "position": "K"
-      },
-      "dropped": {
-        "player_id": "2020",
-        "name": "Cairo Santos",
-        "position": "K"
-      },
-      "faab": 1,
-      "remark": null
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1431138873475358720",
-      "timestamp": 1795594451402,
-      "manager_id": "matt",
-      "team_name": "theMadgician",
-      "added": {
-        "player_id": "6865",
-        "name": "Colby Parkinson",
-        "position": "TE"
-      },
-      "dropped": {
-        "player_id": "8136",
-        "name": "Rachaad White",
-        "position": "RB"
-      },
-      "faab": 1,
-      "remark": "depth"
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1431138711537459200",
-      "timestamp": 1795594451402,
-      "manager_id": "matt",
-      "team_name": "theMadgician",
-      "added": {
-        "player_id": "10213",
-        "name": "Tre Tucker",
-        "position": "WR"
-      },
-      "dropped": null,
-      "faab": 4,
-      "remark": null
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1431138416648519680",
-      "timestamp": 1795594451402,
-      "manager_id": "matt",
-      "team_name": "theMadgician",
-      "added": {
-        "player_id": "NYG",
-        "name": "NYG",
-        "position": "DEF"
-      },
-      "dropped": {
-        "player_id": "LAC",
-        "name": "LAC",
-        "position": "DEF"
-      },
-      "faab": 4,
-      "remark": null
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1431090551624601600",
-      "timestamp": 1795594451402,
-      "manager_id": "mark",
-      "team_name": "Supernovas",
-      "added": {
-        "player_id": "12483",
-        "name": "Jack Bech",
-        "position": "WR"
-      },
-      "dropped": {
-        "player_id": "4037",
-        "name": "Chris Godwin Jr.",
-        "position": "WR"
-      },
-      "faab": 6,
-      "remark": "depth"
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1431026533434163200",
-      "timestamp": 1795594451402,
-      "manager_id": "dennis",
-      "team_name": "Big Dumb Sports",
-      "added": {
-        "player_id": "3214",
-        "name": "Hunter Henry",
-        "position": "TE"
-      },
-      "dropped": {
-        "player_id": "5012",
-        "name": "Mark Andrews",
-        "position": "TE"
-      },
-      "faab": 5,
-      "remark": null
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1430390514498170880",
-      "timestamp": 1795594451402,
-      "manager_id": "bill_m",
-      "team_name": "Bandits",
-      "added": {
-        "player_id": "4066",
-        "name": "Evan Engram",
-        "position": "TE"
-      },
-      "dropped": {
-        "player_id": "9482",
-        "name": "Michael Mayer",
-        "position": "TE"
-      },
-      "faab": 0,
-      "remark": null
     }
   ]
 }
