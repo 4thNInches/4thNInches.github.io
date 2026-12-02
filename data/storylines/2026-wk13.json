@@ -89,22 +89,31 @@
           "data": {
             "positional_edge": [
               {
+                "position": "QB",
+                "leader": "a",
+                "projected_ppw": {
+                  "a": 20.52,
+                  "b": 17.59
+                },
+                "gap": 2.93
+              },
+              {
                 "position": "RB",
                 "leader": "a",
                 "projected_ppw": {
-                  "a": 16.5,
-                  "b": 12.15
+                  "a": 16.66,
+                  "b": 11.37
                 },
-                "gap": 4.35
+                "gap": 5.3
               },
               {
                 "position": "WR",
                 "leader": "b",
                 "projected_ppw": {
-                  "a": 16.04,
-                  "b": 19.78
+                  "a": 15.4,
+                  "b": 20.19
                 },
-                "gap": 3.74
+                "gap": 4.8
               }
             ]
           }
@@ -178,19 +187,19 @@
                 "position": "RB",
                 "leader": "a",
                 "projected_ppw": {
-                  "a": 15.59,
-                  "b": 7.73
+                  "a": 13.95,
+                  "b": 7.52
                 },
-                "gap": 7.86
+                "gap": 6.44
               },
               {
                 "position": "WR",
                 "leader": "b",
                 "projected_ppw": {
-                  "a": 19.62,
-                  "b": 22.58
+                  "a": 19.81,
+                  "b": 23.37
                 },
-                "gap": 2.96
+                "gap": 3.56
               }
             ]
           }
@@ -274,31 +283,31 @@
           "data": {
             "positional_edge": [
               {
+                "position": "QB",
+                "leader": "a",
+                "projected_ppw": {
+                  "a": 21.02,
+                  "b": 18.61
+                },
+                "gap": 2.42
+              },
+              {
                 "position": "RB",
                 "leader": "a",
                 "projected_ppw": {
-                  "a": 29.59,
-                  "b": 21.29
+                  "a": 29.86,
+                  "b": 21.54
                 },
-                "gap": 8.3
+                "gap": 8.32
               },
               {
                 "position": "WR",
                 "leader": "b",
                 "projected_ppw": {
-                  "a": 14.16,
-                  "b": 31.56
+                  "a": 14.21,
+                  "b": 29.85
                 },
-                "gap": 17.4
-              },
-              {
-                "position": "TE",
-                "leader": "b",
-                "projected_ppw": {
-                  "a": 8.49,
-                  "b": 11.13
-                },
-                "gap": 2.65
+                "gap": 15.65
               }
             ]
           }
@@ -379,19 +388,19 @@
                 "position": "RB",
                 "leader": "a",
                 "projected_ppw": {
-                  "a": 22.01,
-                  "b": 16.35
+                  "a": 21.81,
+                  "b": 16.75
                 },
-                "gap": 5.66
+                "gap": 5.06
               },
               {
                 "position": "WR",
                 "leader": "b",
                 "projected_ppw": {
-                  "a": 16.65,
-                  "b": 19.27
+                  "a": 16.99,
+                  "b": 19.37
                 },
-                "gap": 2.62
+                "gap": 2.38
               }
             ]
           }
@@ -494,37 +503,28 @@
                 "position": "QB",
                 "leader": "b",
                 "projected_ppw": {
-                  "a": 17.11,
-                  "b": 21.32
+                  "a": 16.78,
+                  "b": 21.05
                 },
-                "gap": 4.21
+                "gap": 4.27
               },
               {
                 "position": "RB",
                 "leader": "b",
                 "projected_ppw": {
-                  "a": 18.48,
-                  "b": 21.76
+                  "a": 19.59,
+                  "b": 22.91
                 },
-                "gap": 3.27
-              },
-              {
-                "position": "WR",
-                "leader": "b",
-                "projected_ppw": {
-                  "a": 14.92,
-                  "b": 18.62
-                },
-                "gap": 3.7
+                "gap": 3.32
               },
               {
                 "position": "TE",
                 "leader": "a",
                 "projected_ppw": {
-                  "a": 15.51,
-                  "b": 6.89
+                  "a": 15.45,
+                  "b": 9.54
                 },
-                "gap": 8.62
+                "gap": 5.91
               }
             ]
           }
@@ -605,37 +605,28 @@
                 "position": "QB",
                 "leader": "b",
                 "projected_ppw": {
-                  "a": 17.85,
-                  "b": 21.54
+                  "a": 17.88,
+                  "b": 21.66
                 },
-                "gap": 3.69
-              },
-              {
-                "position": "RB",
-                "leader": "b",
-                "projected_ppw": {
-                  "a": 17.53,
-                  "b": 21.05
-                },
-                "gap": 3.51
+                "gap": 3.78
               },
               {
                 "position": "WR",
                 "leader": "a",
                 "projected_ppw": {
-                  "a": 18.91,
+                  "a": 18.98,
                   "b": 8.81
                 },
-                "gap": 10.1
+                "gap": 10.16
               },
               {
                 "position": "TE",
                 "leader": "b",
                 "projected_ppw": {
-                  "a": 10.75,
-                  "b": 18.53
+                  "a": 10.74,
+                  "b": 17.63
                 },
-                "gap": 7.78
+                "gap": 6.89
               }
             ]
           }
