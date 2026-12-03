@@ -1,7 +1,26 @@
 {
-  "generated_at": "2026-12-02T13:45:17.132549+00:00",
+  "generated_at": "2026-12-03T17:59:32.843853+00:00",
   "window_days": 7,
   "items": [
+    {
+      "type": "waiver_move",
+      "transaction_id": "1434215476275183616",
+      "timestamp": 1796306125280,
+      "manager_id": "matt",
+      "team_name": "theMadgician",
+      "added": {
+        "player_id": "6803",
+        "name": "Brandon Aiyuk",
+        "position": "WR"
+      },
+      "dropped": {
+        "player_id": "10213",
+        "name": "Tre Tucker",
+        "position": "WR"
+      },
+      "faab": null,
+      "remark": null
+    },
     {
       "type": "waiver_move",
       "transaction_id": "1433840262051819520",
@@ -102,7 +121,7 @@
       },
       "dropped": null,
       "faab": 3,
-      "remark": "depth"
+      "remark": null
     },
     {
       "type": "waiver_move",
@@ -247,82 +266,6 @@
       },
       "faab": null,
       "remark": null
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1431494243385380864",
-      "timestamp": 1795657332801,
-      "manager_id": "bob",
-      "team_name": "packerlove24",
-      "added": {
-        "player_id": "12496",
-        "name": "Tai Felton",
-        "position": "WR"
-      },
-      "dropped": {
-        "player_id": "11624",
-        "name": "Xavier Worthy",
-        "position": "WR"
-      },
-      "faab": null,
-      "remark": "depth"
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1431493466294063104",
-      "timestamp": 1795657147528,
-      "manager_id": "bob",
-      "team_name": "packerlove24",
-      "added": {
-        "player_id": "13317",
-        "name": "Ted Hurst III",
-        "position": "WR"
-      },
-      "dropped": {
-        "player_id": "6806",
-        "name": "J.K. Dobbins",
-        "position": "RB"
-      },
-      "faab": null,
-      "remark": null
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1431462185913028608",
-      "timestamp": 1795649689704,
-      "manager_id": "kodi",
-      "team_name": "VRDNO",
-      "added": {
-        "player_id": "WAS",
-        "name": "WAS",
-        "position": "DEF"
-      },
-      "dropped": {
-        "player_id": "BUF",
-        "name": "BUF",
-        "position": "DEF"
-      },
-      "faab": null,
-      "remark": null
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1431367049476571136",
-      "timestamp": 1795627007411,
-      "manager_id": "nick",
-      "team_name": "Jake From State Farm",
-      "added": {
-        "player_id": "13833",
-        "name": "Dominic Zvada",
-        "position": "K"
-      },
-      "dropped": {
-        "player_id": "12185",
-        "name": "Spencer Shrader",
-        "position": "K"
-      },
-      "faab": null,
-      "remark": "streamer"
     }
   ]
 }
