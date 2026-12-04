@@ -1,7 +1,55 @@
 {
-  "generated_at": "2026-12-03T17:59:32.843853+00:00",
+  "generated_at": "2026-12-04T10:11:32.261751+00:00",
   "window_days": 7,
   "items": [
+    {
+      "type": "live_score",
+      "week": 13,
+      "team_a": "packerlove24",
+      "score_a": 42.4,
+      "projected_a": 139.49,
+      "team_b": "ROK Navy's Finest",
+      "score_b": 10.0,
+      "projected_b": 135.03,
+      "timestamp": 1796379092261.5261
+    },
+    {
+      "type": "live_score",
+      "week": 13,
+      "team_a": "VRDNO",
+      "score_a": 14.2,
+      "projected_a": 137.88,
+      "team_b": "Big Dumb Sports",
+      "score_b": 5.0,
+      "projected_b": 132.52,
+      "timestamp": 1796379092261.522
+    },
+    {
+      "type": "live_score",
+      "week": 13,
+      "team_a": "Supernova Takeover",
+      "score_a": 11.7,
+      "projected_a": 132.61,
+      "team_b": "Tanner Time",
+      "score_b": 0,
+      "projected_b": 108.84,
+      "timestamp": 1796379092261.501
+    },
+    {
+      "type": "waiver_move",
+      "transaction_id": "1434346008602501120",
+      "timestamp": 1796337246613,
+      "manager_id": "nick",
+      "team_name": "Jake From State Farm",
+      "added": {
+        "player_id": "13322",
+        "name": "Sam Roush",
+        "position": "TE"
+      },
+      "dropped": null,
+      "faab": null,
+      "remark": null
+    },
     {
       "type": "waiver_move",
       "transaction_id": "1434215476275183616",
