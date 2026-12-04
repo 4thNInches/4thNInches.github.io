@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:11:32.261751+00:00",
+  "generated_at": "2026-12-04T20:38:27.282840+00:00",
   "window_days": 7,
   "items": [
     {
@@ -7,33 +7,33 @@
       "week": 13,
       "team_a": "packerlove24",
       "score_a": 42.4,
-      "projected_a": 139.49,
+      "projected_a": 139.53,
       "team_b": "ROK Navy's Finest",
       "score_b": 10.0,
-      "projected_b": 135.03,
-      "timestamp": 1796379092261.5261
+      "projected_b": 135.8,
+      "timestamp": 1796416707282.581
     },
     {
       "type": "live_score",
       "week": 13,
       "team_a": "VRDNO",
       "score_a": 14.2,
-      "projected_a": 137.88,
+      "projected_a": 139.7,
       "team_b": "Big Dumb Sports",
       "score_b": 5.0,
-      "projected_b": 132.52,
-      "timestamp": 1796379092261.522
+      "projected_b": 132.29,
+      "timestamp": 1796416707282.5762
     },
     {
       "type": "live_score",
       "week": 13,
       "team_a": "Supernova Takeover",
       "score_a": 11.7,
-      "projected_a": 132.61,
+      "projected_a": 132.24,
       "team_b": "Tanner Time",
       "score_b": 0,
-      "projected_b": 108.84,
-      "timestamp": 1796379092261.501
+      "projected_b": 108.69,
+      "timestamp": 1796416707282.5588
     },
     {
       "type": "waiver_move",
@@ -295,25 +295,6 @@
       },
       "faab": null,
       "remark": "depth"
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1432079196699521024",
-      "timestamp": 1795796796540,
-      "manager_id": "john",
-      "team_name": "Chig-a-Doodle-Doo",
-      "added": {
-        "player_id": "11646",
-        "name": "Jalen Coker",
-        "position": "WR"
-      },
-      "dropped": {
-        "player_id": "9502",
-        "name": "Tank Dell",
-        "position": "WR"
-      },
-      "faab": null,
-      "remark": null
     }
   ]
 }
