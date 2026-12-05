@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:38:27.282840+00:00",
+  "generated_at": "2026-12-05T07:15:40.693904+00:00",
   "window_days": 7,
   "items": [
     {
@@ -7,33 +7,101 @@
       "week": 13,
       "team_a": "packerlove24",
       "score_a": 42.4,
-      "projected_a": 139.53,
+      "projected_a": 140.88,
       "team_b": "ROK Navy's Finest",
       "score_b": 10.0,
-      "projected_b": 135.8,
-      "timestamp": 1796416707282.581
+      "projected_b": 135.04,
+      "timestamp": 1796454940693.678
     },
     {
       "type": "live_score",
       "week": 13,
       "team_a": "VRDNO",
       "score_a": 14.2,
-      "projected_a": 139.7,
+      "projected_a": 139.56,
       "team_b": "Big Dumb Sports",
       "score_b": 5.0,
-      "projected_b": 132.29,
-      "timestamp": 1796416707282.5762
+      "projected_b": 122.24,
+      "timestamp": 1796454940693.674
     },
     {
       "type": "live_score",
       "week": 13,
       "team_a": "Supernova Takeover",
       "score_a": 11.7,
-      "projected_a": 132.24,
+      "projected_a": 131.84,
       "team_b": "Tanner Time",
       "score_b": 0,
-      "projected_b": 108.69,
-      "timestamp": 1796416707282.5588
+      "projected_b": 108.58,
+      "timestamp": 1796454940693.6592
+    },
+    {
+      "type": "waiver_move",
+      "transaction_id": "1434707591396622336",
+      "timestamp": 1796423454668,
+      "manager_id": "mark",
+      "team_name": "Supernovas",
+      "added": {
+        "player_id": "4039",
+        "name": "Cooper Kupp",
+        "position": "WR"
+      },
+      "dropped": {
+        "player_id": "11631",
+        "name": "Brian Thomas Jr.",
+        "position": "WR"
+      },
+      "faab": null,
+      "remark": null
+    },
+    {
+      "type": "waiver_move",
+      "transaction_id": "1434691092279750656",
+      "timestamp": 1796419520973,
+      "manager_id": "matt",
+      "team_name": "theMadgician",
+      "added": {
+        "player_id": "12502",
+        "name": "Gunnar Helm",
+        "position": "TE"
+      },
+      "dropped": null,
+      "faab": null,
+      "remark": "depth"
+    },
+    {
+      "type": "waiver_move",
+      "transaction_id": "1434691064102387712",
+      "timestamp": 1796419514254,
+      "manager_id": "matt",
+      "team_name": "theMadgician",
+      "added": {
+        "player_id": "9502",
+        "name": "Tank Dell",
+        "position": "WR"
+      },
+      "dropped": null,
+      "faab": null,
+      "remark": null
+    },
+    {
+      "type": "waiver_move",
+      "transaction_id": "1434690757721071616",
+      "timestamp": 1796419441208,
+      "manager_id": "john",
+      "team_name": "Chig-a-Doodle-Doo",
+      "added": {
+        "player_id": "6130",
+        "name": "Devin Singletary",
+        "position": "RB"
+      },
+      "dropped": {
+        "player_id": "8121",
+        "name": "Romeo Doubs",
+        "position": "WR"
+      },
+      "faab": null,
+      "remark": null
     },
     {
       "type": "waiver_move",
@@ -257,44 +325,6 @@
       "dropped": null,
       "faab": null,
       "remark": null
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1432181802792939520",
-      "timestamp": 1795821259739,
-      "manager_id": "mikey_g",
-      "team_name": "Supernova Takeover",
-      "added": {
-        "player_id": "1373",
-        "name": "Geno Smith",
-        "position": "QB"
-      },
-      "dropped": {
-        "player_id": "3271",
-        "name": "Tyler Higbee",
-        "position": "TE"
-      },
-      "faab": null,
-      "remark": null
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1432150788653723648",
-      "timestamp": 1795813865391,
-      "manager_id": "mark",
-      "team_name": "Supernovas",
-      "added": {
-        "player_id": "11631",
-        "name": "Brian Thomas Jr.",
-        "position": "WR"
-      },
-      "dropped": {
-        "player_id": "8154",
-        "name": "Brian Robinson Jr.",
-        "position": "RB"
-      },
-      "faab": null,
-      "remark": "depth"
     }
   ]
 }
