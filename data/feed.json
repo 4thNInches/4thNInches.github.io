@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:59:06.430820+00:00",
+  "generated_at": "2026-12-06T01:35:03.470760+00:00",
   "window_days": 7,
   "items": [
     {
@@ -7,33 +7,33 @@
       "week": 13,
       "team_a": "packerlove24",
       "score_a": 42.4,
-      "projected_a": 140.76,
+      "projected_a": 140.83,
       "team_b": "ROK Navy's Finest",
       "score_b": 10.0,
-      "projected_b": 134.84,
-      "timestamp": 1796489946430.605
+      "projected_b": 134.64,
+      "timestamp": 1796520903470.478
     },
     {
       "type": "live_score",
       "week": 13,
       "team_a": "VRDNO",
       "score_a": 14.2,
-      "projected_a": 139.03,
+      "projected_a": 139.34,
       "team_b": "Big Dumb Sports",
       "score_b": 5.0,
-      "projected_b": 122.05,
-      "timestamp": 1796489946430.5999
+      "projected_b": 122.22,
+      "timestamp": 1796520903470.4731
     },
     {
       "type": "live_score",
       "week": 13,
       "team_a": "Supernova Takeover",
       "score_a": 11.7,
-      "projected_a": 131.8,
+      "projected_a": 132.25,
       "team_b": "Tanner Time",
       "score_b": 0,
-      "projected_b": 108.62,
-      "timestamp": 1796489946430.581
+      "projected_b": 99.0,
+      "timestamp": 1796520903470.4548
     },
     {
       "type": "waiver_move",
@@ -308,21 +308,6 @@
         "name": "Ted Hurst III",
         "position": "WR"
       },
-      "faab": null,
-      "remark": null
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1432517081273757696",
-      "timestamp": 1795901196357,
-      "manager_id": "matt",
-      "team_name": "theMadgician",
-      "added": {
-        "player_id": "13394",
-        "name": "Josh Cameron",
-        "position": "WR"
-      },
-      "dropped": null,
       "faab": null,
       "remark": null
     }
