@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:35:03.470760+00:00",
+  "generated_at": "2026-12-06T13:09:23.671658+00:00",
   "window_days": 7,
   "items": [
     {
@@ -7,33 +7,33 @@
       "week": 13,
       "team_a": "packerlove24",
       "score_a": 42.4,
-      "projected_a": 140.83,
+      "projected_a": 140.82,
       "team_b": "ROK Navy's Finest",
       "score_b": 10.0,
-      "projected_b": 134.64,
-      "timestamp": 1796520903470.478
+      "projected_b": 134.66,
+      "timestamp": 1796562563671.449
     },
     {
       "type": "live_score",
       "week": 13,
       "team_a": "VRDNO",
       "score_a": 14.2,
-      "projected_a": 139.34,
+      "projected_a": 139.21,
       "team_b": "Big Dumb Sports",
       "score_b": 5.0,
-      "projected_b": 122.22,
-      "timestamp": 1796520903470.4731
+      "projected_b": 122.44,
+      "timestamp": 1796562563671.4438
     },
     {
       "type": "live_score",
       "week": 13,
       "team_a": "Supernova Takeover",
       "score_a": 11.7,
-      "projected_a": 132.25,
+      "projected_a": 132.12,
       "team_b": "Tanner Time",
       "score_b": 0,
-      "projected_b": 99.0,
-      "timestamp": 1796520903470.4548
+      "projected_b": 99.07,
+      "timestamp": 1796562563671.4238
     },
     {
       "type": "waiver_move",
