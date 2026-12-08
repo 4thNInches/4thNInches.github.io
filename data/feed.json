@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T10:41:03.028641+00:00",
+  "generated_at": "2026-12-08T23:26:26.967728+00:00",
   "window_days": 7,
   "items": [
     {
@@ -140,7 +140,7 @@
         "position": "WR"
       },
       "faab": null,
-      "remark": null
+      "remark": "depth"
     },
     {
       "type": "waiver_move",
@@ -227,7 +227,7 @@
       },
       "dropped": null,
       "faab": 6,
-      "remark": null
+      "remark": "depth"
     },
     {
       "type": "waiver_move",
