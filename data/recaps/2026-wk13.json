@@ -1,0 +1,27 @@
+{
+  "season": "2026",
+  "week": 13,
+  "context": "This week's 12 teams put up 1515.94 points between them, 126.33 a team. Supernova Takeover escaped with a 0.2-point win over Tanner Time -- the 2nd closest game in league history.",
+  "awards": [
+    {
+      "type": "best_bench",
+      "name": "Best Bench",
+      "text": "Somewhere, Carnell Tate is still on Jake From State Farm's bench wondering why -- 39.7 points' worth of wondering, out of 79.7 total left stranded."
+    },
+    {
+      "type": "you_didnt_lose",
+      "name": "You Didn't Lose!",
+      "text": "Big Dumb Sports did the bare minimum (108.12, 10th in the league) and it was enough, because VRDNO did even less (90.3)."
+    },
+    {
+      "type": "great_defense",
+      "name": "Great Defense!",
+      "text": "Big Dumb Sports held VRDNO to just 90.3 points -- the 12th-worst score in the league this week -- on the way to the win."
+    },
+    {
+      "type": "mega_blowout",
+      "name": "Mega Blowout",
+      "text": "ROK Navy's Finest demolished packerlove24 161.28-120.54, a 40.74-point margin -- the biggest blowout of the week."
+    }
+  ]
+}

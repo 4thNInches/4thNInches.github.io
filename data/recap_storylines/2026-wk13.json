@@ -1,0 +1,116 @@
+{
+  "season": "2026",
+  "week": 13,
+  "awards": [
+    {
+      "type": "best_bench",
+      "name": "Best Bench",
+      "data": {
+        "manager_id": "nick",
+        "team_name": "Jake From State Farm",
+        "bench_points": 79.7,
+        "top_bench_player": {
+          "name": "Carnell Tate",
+          "points": 39.7
+        }
+      }
+    },
+    {
+      "type": "you_didnt_lose",
+      "name": "You Didn't Lose!",
+      "data": {
+        "winner": {
+          "manager_id": "dennis",
+          "team_name": "Big Dumb Sports",
+          "score": 108.12,
+          "rank": 10
+        },
+        "loser": {
+          "manager_id": "kodi",
+          "team_name": "VRDNO",
+          "score": 90.3,
+          "rank": 12
+        }
+      }
+    },
+    {
+      "type": "great_defense",
+      "name": "Great Defense!",
+      "data": {
+        "winner": {
+          "manager_id": "dennis",
+          "team_name": "Big Dumb Sports",
+          "score": 108.12
+        },
+        "loser": {
+          "manager_id": "kodi",
+          "team_name": "VRDNO",
+          "score": 90.3,
+          "rank": 12
+        }
+      }
+    },
+    {
+      "type": "mega_blowout",
+      "name": "Mega Blowout",
+      "data": {
+        "winner": {
+          "manager_id": "mikey_k",
+          "team_name": "ROK Navy's Finest",
+          "score": 161.28
+        },
+        "loser": {
+          "manager_id": "bob",
+          "team_name": "packerlove24",
+          "score": 120.54
+        },
+        "margin": 40.74
+      }
+    }
+  ],
+  "context": {
+    "weekly_total": 1515.94,
+    "weekly_avg": 126.33,
+    "num_teams": 12,
+    "candidates": [
+      {
+        "type": "closest_game",
+        "rank": 2,
+        "data": {
+          "team_a": "Supernova Takeover",
+          "team_b": "Tanner Time",
+          "score_a": 142.02,
+          "score_b": 141.82,
+          "margin": 0.2
+        }
+      },
+      {
+        "type": "lowest_score",
+        "rank": 149,
+        "data": {
+          "team_name": "VRDNO",
+          "score": 90.3
+        }
+      },
+      {
+        "type": "highest_score",
+        "rank": 278,
+        "data": {
+          "team_name": "ROK Navy's Finest",
+          "score": 161.28
+        }
+      },
+      {
+        "type": "biggest_blowout",
+        "rank": 318,
+        "data": {
+          "team_a": "ROK Navy's Finest",
+          "team_b": "packerlove24",
+          "score_a": 161.28,
+          "score_b": 120.54,
+          "margin": 40.74
+        }
+      }
+    ]
+  }
+}
