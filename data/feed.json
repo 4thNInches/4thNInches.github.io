@@ -1,7 +1,98 @@
 {
-  "generated_at": "2026-12-10T02:47:38.088908+00:00",
+  "generated_at": "2026-12-10T19:27:35.013013+00:00",
   "window_days": 7,
   "items": [
+    {
+      "type": "waiver_move",
+      "transaction_id": "1436747165392203776",
+      "timestamp": 1796909727002,
+      "manager_id": "matt",
+      "team_name": "theMadgician",
+      "added": {
+        "player_id": "LV",
+        "name": "LV",
+        "position": "DEF"
+      },
+      "dropped": {
+        "player_id": "NE",
+        "name": "NE",
+        "position": "DEF"
+      },
+      "faab": null,
+      "remark": "streamer"
+    },
+    {
+      "type": "waiver_move",
+      "transaction_id": "1436361107466895360",
+      "timestamp": 1796887469818,
+      "manager_id": "matt",
+      "team_name": "theMadgician",
+      "added": {
+        "player_id": "NE",
+        "name": "NE",
+        "position": "DEF"
+      },
+      "dropped": {
+        "player_id": "BUF",
+        "name": "BUF",
+        "position": "DEF"
+      },
+      "faab": 0,
+      "remark": "depth"
+    },
+    {
+      "type": "waiver_move",
+      "transaction_id": "1436623870424522752",
+      "timestamp": 1796880331191,
+      "manager_id": "bob",
+      "team_name": "packerlove24",
+      "added": {
+        "player_id": "10213",
+        "name": "Tre Tucker",
+        "position": "WR"
+      },
+      "dropped": null,
+      "faab": null,
+      "remark": null
+    },
+    {
+      "type": "waiver_move",
+      "transaction_id": "1436623186295791616",
+      "timestamp": 1796880168082,
+      "manager_id": "john",
+      "team_name": "Chig-a-Doodle-Doo",
+      "added": {
+        "player_id": "13968",
+        "name": "Drew Stevens",
+        "position": "K"
+      },
+      "dropped": {
+        "player_id": "GB",
+        "name": "GB",
+        "position": "DEF"
+      },
+      "faab": null,
+      "remark": null
+    },
+    {
+      "type": "waiver_move",
+      "transaction_id": "1436622385011785731",
+      "timestamp": 1796879977041,
+      "manager_id": "bob",
+      "team_name": "packerlove24",
+      "added": {
+        "player_id": "12185",
+        "name": "Spencer Shrader",
+        "position": "K"
+      },
+      "dropped": {
+        "player_id": "7839",
+        "name": "Evan McPherson",
+        "position": "K"
+      },
+      "faab": null,
+      "remark": null
+    },
     {
       "type": "waiver_move",
       "transaction_id": "1436569090532605952",
@@ -114,7 +205,7 @@
         "position": "DEF"
       },
       "faab": 0,
-      "remark": "depth"
+      "remark": null
     },
     {
       "type": "waiver_move",
@@ -171,7 +262,7 @@
         "position": "WR"
       },
       "faab": null,
-      "remark": null
+      "remark": "depth"
     },
     {
       "type": "waiver_move",
@@ -287,25 +378,6 @@
         "position": "TE"
       },
       "dropped": null,
-      "faab": null,
-      "remark": "depth"
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1434215476275183616",
-      "timestamp": 1796306125280,
-      "manager_id": "matt",
-      "team_name": "theMadgician",
-      "added": {
-        "player_id": "6803",
-        "name": "Brandon Aiyuk",
-        "position": "WR"
-      },
-      "dropped": {
-        "player_id": "10213",
-        "name": "Tre Tucker",
-        "position": "WR"
-      },
       "faab": null,
       "remark": "depth"
     }
