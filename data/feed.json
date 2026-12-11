@@ -1,7 +1,127 @@
 {
-  "generated_at": "2026-12-10T19:27:35.013013+00:00",
+  "generated_at": "2026-12-11T10:04:49.321148+00:00",
   "window_days": 7,
   "items": [
+    {
+      "type": "live_score",
+      "week": 14,
+      "team_a": "packerlove24",
+      "score_a": 9.8,
+      "projected_a": 139.03,
+      "team_b": "VRDNO",
+      "score_b": 0,
+      "projected_b": 124.27,
+      "timestamp": 1796983489320.905
+    },
+    {
+      "type": "live_score",
+      "week": 14,
+      "team_a": "Big Dumb Sports",
+      "score_a": 7.3,
+      "projected_a": 141.42,
+      "team_b": "Newman’s Owen",
+      "score_b": 0,
+      "projected_b": 131.74,
+      "timestamp": 1796983489320.901
+    },
+    {
+      "type": "live_score",
+      "week": 14,
+      "team_a": "ROK Navy's Finest",
+      "score_a": 29.54,
+      "projected_a": 133.09,
+      "team_b": "Tanner Time",
+      "score_b": 0,
+      "projected_b": 109.09,
+      "timestamp": 1796983489320.8972
+    },
+    {
+      "type": "live_score",
+      "week": 14,
+      "team_a": "theMadgician",
+      "score_a": 7.5,
+      "projected_a": 142.08,
+      "team_b": "Chig-a-Doodle-Doo",
+      "score_b": 6.7,
+      "projected_b": 122.07,
+      "timestamp": 1796983489320.882
+    },
+    {
+      "type": "waiver_move",
+      "transaction_id": "1436747253887832064",
+      "timestamp": 1796963070276,
+      "manager_id": "matt",
+      "team_name": "theMadgician",
+      "added": {
+        "player_id": "GB",
+        "name": "GB",
+        "position": "DEF"
+      },
+      "dropped": {
+        "player_id": "13394",
+        "name": "Josh Cameron",
+        "position": "WR"
+      },
+      "faab": 0,
+      "remark": "depth"
+    },
+    {
+      "type": "waiver_move",
+      "transaction_id": "1436901249759842304",
+      "timestamp": 1796946463578,
+      "manager_id": "anthony",
+      "team_name": "Tanner Time",
+      "added": {
+        "player_id": "12509",
+        "name": "Tre' Harris",
+        "position": "WR"
+      },
+      "dropped": {
+        "player_id": "12700",
+        "name": "Gavin Bartholomew",
+        "position": "TE"
+      },
+      "faab": null,
+      "remark": null
+    },
+    {
+      "type": "waiver_move",
+      "transaction_id": "1436877372128247808",
+      "timestamp": 1796940770707,
+      "manager_id": "john",
+      "team_name": "Chig-a-Doodle-Doo",
+      "added": {
+        "player_id": "8205",
+        "name": "Isiah Pacheco",
+        "position": "RB"
+      },
+      "dropped": {
+        "player_id": "7021",
+        "name": "Rico Dowdle",
+        "position": "RB"
+      },
+      "faab": null,
+      "remark": "depth"
+    },
+    {
+      "type": "waiver_move",
+      "transaction_id": "1436839455813042176",
+      "timestamp": 1796931730753,
+      "manager_id": "mark",
+      "team_name": "Supernovas",
+      "added": {
+        "player_id": "9228",
+        "name": "Bryce Young",
+        "position": "QB"
+      },
+      "dropped": {
+        "player_id": "4195",
+        "name": "Jake Elliott",
+        "position": "K"
+      },
+      "faab": null,
+      "remark": "depth"
+    },
     {
       "type": "waiver_move",
       "transaction_id": "1436747165392203776",
@@ -363,21 +483,6 @@
         "name": "Romeo Doubs",
         "position": "WR"
       },
-      "faab": null,
-      "remark": "depth"
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1434346008602501120",
-      "timestamp": 1796337246613,
-      "manager_id": "nick",
-      "team_name": "Jake From State Farm",
-      "added": {
-        "player_id": "13322",
-        "name": "Sam Roush",
-        "position": "TE"
-      },
-      "dropped": null,
       "faab": null,
       "remark": "depth"
     }
