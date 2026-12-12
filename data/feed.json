@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T05:41:46.920912+00:00",
+  "generated_at": "2026-12-12T23:55:29.542349+00:00",
   "window_days": 7,
   "items": [
     {
@@ -7,44 +7,101 @@
       "week": 14,
       "team_a": "packerlove24",
       "score_a": 9.8,
-      "projected_a": 145.0,
+      "projected_a": 146.33,
       "team_b": "VRDNO",
       "score_b": 0,
-      "projected_b": 125.13,
-      "timestamp": 1797054106920.694
+      "projected_b": 127.48,
+      "timestamp": 1797119729542.1091
     },
     {
       "type": "live_score",
       "week": 14,
       "team_a": "Big Dumb Sports",
       "score_a": 7.3,
-      "projected_a": 128.42,
+      "projected_a": 127.95,
       "team_b": "Newman’s Owen",
       "score_b": 0,
-      "projected_b": 131.58,
-      "timestamp": 1797054106920.69
+      "projected_b": 132.29,
+      "timestamp": 1797119729542.106
     },
     {
       "type": "live_score",
       "week": 14,
       "team_a": "ROK Navy's Finest",
       "score_a": 29.54,
-      "projected_a": 133.37,
+      "projected_a": 133.93,
       "team_b": "Tanner Time",
       "score_b": 0,
-      "projected_b": 107.44,
-      "timestamp": 1797054106920.687
+      "projected_b": 108.27,
+      "timestamp": 1797119729542.103
     },
     {
       "type": "live_score",
       "week": 14,
       "team_a": "theMadgician",
       "score_a": 7.5,
-      "projected_a": 143.7,
+      "projected_a": 143.99,
       "team_b": "Chig-a-Doodle-Doo",
       "score_b": 6.7,
-      "projected_b": 122.2,
-      "timestamp": 1797054106920.67
+      "projected_b": 107.7,
+      "timestamp": 1797119729542.085
+    },
+    {
+      "type": "waiver_move",
+      "transaction_id": "1437586462957637632",
+      "timestamp": 1797109831135,
+      "manager_id": "nick",
+      "team_name": "Jake From State Farm",
+      "added": {
+        "player_id": "7021",
+        "name": "Rico Dowdle",
+        "position": "RB"
+      },
+      "dropped": {
+        "player_id": "13833",
+        "name": "Dominic Zvada",
+        "position": "K"
+      },
+      "faab": null,
+      "remark": "depth"
+    },
+    {
+      "type": "waiver_move",
+      "transaction_id": "1437581799260696576",
+      "timestamp": 1797108719224,
+      "manager_id": "nick",
+      "team_name": "Jake From State Farm",
+      "added": {
+        "player_id": "2359",
+        "name": "Ameer Abdullah",
+        "position": "RB"
+      },
+      "dropped": {
+        "player_id": "5119",
+        "name": "Jason Sanders",
+        "position": "K"
+      },
+      "faab": null,
+      "remark": null
+    },
+    {
+      "type": "waiver_move",
+      "transaction_id": "1437516921997127680",
+      "timestamp": 1797093251278,
+      "manager_id": "mark",
+      "team_name": "Supernovas",
+      "added": {
+        "player_id": "6528",
+        "name": "Joey Slye",
+        "position": "K"
+      },
+      "dropped": {
+        "player_id": "12524",
+        "name": "Shedeur Sanders",
+        "position": "QB"
+      },
+      "faab": null,
+      "remark": "streamer"
     },
     {
       "type": "waiver_move",
