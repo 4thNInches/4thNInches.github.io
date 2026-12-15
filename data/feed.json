@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-14T06:17:14.005132+00:00",
+  "generated_at": "2026-12-15T04:52:29.080234+00:00",
   "window_days": 7,
   "items": [
     {
       "type": "live_score",
       "week": 14,
-      "team_a": "packerlove24",
-      "score_a": 129.38,
-      "projected_a": 146.74,
-      "team_b": "VRDNO",
-      "score_b": 114.02,
-      "projected_b": 141.35,
-      "timestamp": 1797229034004.868
+      "team_a": "VRDNO",
+      "score_a": 147.22,
+      "projected_a": 141.75,
+      "team_b": "packerlove24",
+      "score_b": 129.38,
+      "projected_b": 146.74,
+      "timestamp": 1797310349079.993
     },
     {
       "type": "live_score",
@@ -22,7 +22,7 @@
       "team_b": "Supernovas",
       "score_b": 114.06,
       "projected_b": 122.37,
-      "timestamp": 1797229034004.865
+      "timestamp": 1797310349079.99
     },
     {
       "type": "live_score",
@@ -31,20 +31,20 @@
       "score_a": 154.68,
       "projected_a": 144.87,
       "team_b": "Big Dumb Sports",
-      "score_b": 94.64,
-      "projected_b": 113.38,
-      "timestamp": 1797229034004.862
+      "score_b": 121.94,
+      "projected_b": 113.19,
+      "timestamp": 1797310349079.988
     },
     {
       "type": "live_score",
       "week": 14,
       "team_a": "Tanner Time",
-      "score_a": 108.36,
-      "projected_a": 108.9,
+      "score_a": 117.56,
+      "projected_a": 108.74,
       "team_b": "ROK Navy's Finest",
       "score_b": 100.64,
       "projected_b": 125.31,
-      "timestamp": 1797229034004.859
+      "timestamp": 1797310349079.9849
     },
     {
       "type": "live_score",
@@ -53,9 +53,9 @@
       "score_a": 137.58,
       "projected_a": 118.29,
       "team_b": "theMadgician",
-      "score_b": 115.54,
-      "projected_b": 143.6,
-      "timestamp": 1797229034004.855
+      "score_b": 123.54,
+      "projected_b": 143.24,
+      "timestamp": 1797310349079.982
     },
     {
       "type": "live_score",
@@ -66,7 +66,7 @@
       "team_b": "Bandits",
       "score_b": 143.28,
       "projected_b": 116.39,
-      "timestamp": 1797229034004.841
+      "timestamp": 1797310349079.968
     },
     {
       "type": "waiver_move",
@@ -586,25 +586,6 @@
         "position": "TE"
       },
       "faab": 0,
-      "remark": "depth"
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1435727963982163968",
-      "timestamp": 1796666730450,
-      "manager_id": "matt",
-      "team_name": "theMadgician",
-      "added": {
-        "player_id": "4943",
-        "name": "Sam Darnold",
-        "position": "QB"
-      },
-      "dropped": {
-        "player_id": "12502",
-        "name": "Gunnar Helm",
-        "position": "TE"
-      },
-      "faab": null,
       "remark": "depth"
     }
   ]
