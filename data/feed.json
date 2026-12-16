@@ -1,7 +1,45 @@
 {
-  "generated_at": "2026-12-16T03:37:59.473970+00:00",
+  "generated_at": "2026-12-16T15:15:07.916993+00:00",
   "window_days": 7,
   "items": [
+    {
+      "type": "waiver_move",
+      "transaction_id": "1438742422170374144",
+      "timestamp": 1797408857191,
+      "manager_id": "mikey_g",
+      "team_name": "Supernova Takeover",
+      "added": {
+        "player_id": "13317",
+        "name": "Ted Hurst III",
+        "position": "WR"
+      },
+      "dropped": {
+        "player_id": "12499",
+        "name": "Elic Ayomanor",
+        "position": "WR"
+      },
+      "faab": 0,
+      "remark": null
+    },
+    {
+      "type": "waiver_move",
+      "transaction_id": "1438574863588524032",
+      "timestamp": 1797408857191,
+      "manager_id": "nick",
+      "team_name": "Jake From State Farm",
+      "added": {
+        "player_id": "9506",
+        "name": "Sean Tucker",
+        "position": "RB"
+      },
+      "dropped": {
+        "player_id": "2359",
+        "name": "Ameer Abdullah",
+        "position": "RB"
+      },
+      "faab": 1,
+      "remark": null
+    },
     {
       "type": "waiver_move",
       "transaction_id": "1437937081526546432",
@@ -239,7 +277,7 @@
         "position": "WR"
       },
       "faab": 0,
-      "remark": "depth"
+      "remark": "streamer"
     },
     {
       "type": "waiver_move",
@@ -334,7 +372,7 @@
         "position": "DEF"
       },
       "faab": 0,
-      "remark": "depth"
+      "remark": "streamer"
     },
     {
       "type": "waiver_move",
@@ -407,120 +445,6 @@
       },
       "faab": null,
       "remark": null
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1436228885120315392",
-      "timestamp": 1796804094044,
-      "manager_id": "nick",
-      "team_name": "Jake From State Farm",
-      "added": {
-        "player_id": "NYJ",
-        "name": "NYJ",
-        "position": "DEF"
-      },
-      "dropped": {
-        "player_id": "13322",
-        "name": "Sam Roush",
-        "position": "TE"
-      },
-      "faab": 0,
-      "remark": "depth"
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1436189138758934528",
-      "timestamp": 1796804094044,
-      "manager_id": "owen",
-      "team_name": "Newman’s Owen",
-      "added": {
-        "player_id": "11435",
-        "name": "Emanuel Wilson",
-        "position": "RB"
-      },
-      "dropped": {
-        "player_id": "8122",
-        "name": "Zonovan Knight",
-        "position": "RB"
-      },
-      "faab": 3,
-      "remark": null
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1436145910840041472",
-      "timestamp": 1796804094044,
-      "manager_id": "mark",
-      "team_name": "Supernovas",
-      "added": {
-        "player_id": "12524",
-        "name": "Shedeur Sanders",
-        "position": "QB"
-      },
-      "dropped": {
-        "player_id": "11565",
-        "name": "J.J. McCarthy",
-        "position": "QB"
-      },
-      "faab": 11,
-      "remark": null
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1436143817894928384",
-      "timestamp": 1796804094044,
-      "manager_id": "mark",
-      "team_name": "Supernovas",
-      "added": {
-        "player_id": "11729",
-        "name": "Sione Vaki",
-        "position": "RB"
-      },
-      "dropped": {
-        "player_id": "4039",
-        "name": "Cooper Kupp",
-        "position": "WR"
-      },
-      "faab": 53,
-      "remark": null
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1436116492222464000",
-      "timestamp": 1796804094044,
-      "manager_id": "john",
-      "team_name": "Chig-a-Doodle-Doo",
-      "added": {
-        "player_id": "BAL",
-        "name": "BAL",
-        "position": "DEF"
-      },
-      "dropped": {
-        "player_id": "NE",
-        "name": "NE",
-        "position": "DEF"
-      },
-      "faab": 0,
-      "remark": null
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1436070061080064000",
-      "timestamp": 1796804094044,
-      "manager_id": "matt",
-      "team_name": "theMadgician",
-      "added": {
-        "player_id": "11579",
-        "name": "Audric Estime",
-        "position": "RB"
-      },
-      "dropped": {
-        "player_id": "7553",
-        "name": "Kyle Pitts Sr.",
-        "position": "TE"
-      },
-      "faab": 0,
-      "remark": "depth"
     }
   ]
 }
