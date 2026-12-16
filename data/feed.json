@@ -1,73 +1,7 @@
 {
-  "generated_at": "2026-12-15T04:52:29.080234+00:00",
+  "generated_at": "2026-12-16T03:37:59.473970+00:00",
   "window_days": 7,
   "items": [
-    {
-      "type": "live_score",
-      "week": 14,
-      "team_a": "VRDNO",
-      "score_a": 147.22,
-      "projected_a": 141.75,
-      "team_b": "packerlove24",
-      "score_b": 129.38,
-      "projected_b": 146.74,
-      "timestamp": 1797310349079.993
-    },
-    {
-      "type": "live_score",
-      "week": 14,
-      "team_a": "Jake From State Farm",
-      "score_a": 180.74,
-      "projected_a": 146.68,
-      "team_b": "Supernovas",
-      "score_b": 114.06,
-      "projected_b": 122.37,
-      "timestamp": 1797310349079.99
-    },
-    {
-      "type": "live_score",
-      "week": 14,
-      "team_a": "Newman’s Owen",
-      "score_a": 154.68,
-      "projected_a": 144.87,
-      "team_b": "Big Dumb Sports",
-      "score_b": 121.94,
-      "projected_b": 113.19,
-      "timestamp": 1797310349079.988
-    },
-    {
-      "type": "live_score",
-      "week": 14,
-      "team_a": "Tanner Time",
-      "score_a": 117.56,
-      "projected_a": 108.74,
-      "team_b": "ROK Navy's Finest",
-      "score_b": 100.64,
-      "projected_b": 125.31,
-      "timestamp": 1797310349079.9849
-    },
-    {
-      "type": "live_score",
-      "week": 14,
-      "team_a": "Chig-a-Doodle-Doo",
-      "score_a": 137.58,
-      "projected_a": 118.29,
-      "team_b": "theMadgician",
-      "score_b": 123.54,
-      "projected_b": 143.24,
-      "timestamp": 1797310349079.982
-    },
-    {
-      "type": "live_score",
-      "week": 14,
-      "team_a": "Supernova Takeover",
-      "score_a": 168.68,
-      "projected_a": 142.7,
-      "team_b": "Bandits",
-      "score_b": 143.28,
-      "projected_b": 116.39,
-      "timestamp": 1797310349079.968
-    },
     {
       "type": "waiver_move",
       "transaction_id": "1437937081526546432",
@@ -104,7 +38,7 @@
         "position": "WR"
       },
       "faab": null,
-      "remark": null
+      "remark": "depth"
     },
     {
       "type": "waiver_move",
@@ -119,7 +53,7 @@
       },
       "dropped": null,
       "faab": null,
-      "remark": "depth"
+      "remark": null
     },
     {
       "type": "waiver_move",
@@ -210,7 +144,7 @@
         "position": "K"
       },
       "faab": null,
-      "remark": null
+      "remark": "depth"
     },
     {
       "type": "waiver_move",
