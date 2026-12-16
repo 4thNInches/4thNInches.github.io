@@ -1,0 +1,27 @@
+{
+  "season": "2026",
+  "week": 14,
+  "context": "1639.3 points got scored across the league this week, 136.61 per team -- make of that what you will.",
+  "awards": [
+    {
+      "type": "best_bench",
+      "name": "Best Bench",
+      "text": "Supernova Takeover's bench outscored their good sense: 55.9 points left sitting, 15.1 of it from RJ Harvey alone."
+    },
+    {
+      "type": "you_didnt_lose",
+      "name": "You Didn't Lose!",
+      "text": "Tanner Time scored just 117.56 -- the 10th-highest score in the league this week -- but ROK Navy's Finest somehow scored even less (100.64), so the win counts all the same."
+    },
+    {
+      "type": "great_defense",
+      "name": "Great Defense!",
+      "text": "ROK Navy's Finest never had a chance against Tanner Time, managing only 100.64 points all week."
+    },
+    {
+      "type": "mega_blowout",
+      "name": "Mega Blowout",
+      "text": "Not close: Jake From State Farm beat Supernovas by 66.68 points, 180.74 to 114.06."
+    }
+  ]
+}

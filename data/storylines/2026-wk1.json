@@ -13,19 +13,31 @@
       },
       "storylines": [
         {
+          "type": "win_probability",
+          "data": {
+            "team_a_pct": 51.6,
+            "team_b_pct": 48.4,
+            "power_score": {
+              "a": 144.24,
+              "b": 142.44
+            },
+            "as_of_week": 14
+          }
+        },
+        {
           "type": "head_to_head",
           "data": {
             "career_record": {
-              "mikey_g": 1,
+              "mikey_g": 2,
               "mark": 1
             },
             "avg_score": {
-              "mikey_g": 134.23,
-              "mark": 128.09
+              "mikey_g": 142.52,
+              "mark": 122.61
             },
             "current_streak": {
               "manager_id": "mikey_g",
-              "count": 1
+              "count": 2
             }
           }
         },
@@ -67,52 +79,31 @@
           "data": {
             "positional_edge": [
               {
-                "position": "QB",
-                "leader": "a",
-                "projected_ppw": {
-                  "a": 18.87,
-                  "b": 18.02
-                }
-              },
-              {
                 "position": "RB",
                 "leader": "a",
                 "projected_ppw": {
-                  "a": 24.06,
+                  "a": 20.63,
                   "b": 14.53
-                }
+                },
+                "gap": 6.1
               },
               {
                 "position": "WR",
                 "leader": "b",
                 "projected_ppw": {
-                  "a": 14.45,
+                  "a": 17.9,
                   "b": 22.39
-                }
+                },
+                "gap": 4.49
               },
               {
                 "position": "TE",
-                "leader": "a",
+                "leader": "b",
                 "projected_ppw": {
-                  "a": 16.2,
+                  "a": 9.91,
                   "b": 15.35
-                }
-              },
-              {
-                "position": "K",
-                "leader": "a",
-                "projected_ppw": {
-                  "a": 8.01,
-                  "b": 7.26
-                }
-              },
-              {
-                "position": "DEF",
-                "leader": "a",
-                "projected_ppw": {
-                  "a": 10.29,
-                  "b": 6.51
-                }
+                },
+                "gap": 5.45
               }
             ]
           }
@@ -122,27 +113,39 @@
     {
       "team_a": {
         "manager_id": "john",
-        "team_name": "jschnides4"
+        "team_name": "Chig-a-Doodle-Doo"
       },
       "team_b": {
         "manager_id": "anthony",
-        "team_name": "Hurts Over 10.5int @-1000"
+        "team_name": "Tanner Time"
       },
       "storylines": [
+        {
+          "type": "win_probability",
+          "data": {
+            "team_a_pct": 76.2,
+            "team_b_pct": 23.8,
+            "power_score": {
+              "a": 125.18,
+              "b": 102.91
+            },
+            "as_of_week": 14
+          }
+        },
         {
           "type": "head_to_head",
           "data": {
             "career_record": {
-              "john": 5,
+              "john": 6,
               "anthony": 2
             },
             "avg_score": {
-              "john": 139.67,
-              "anthony": 104.74
+              "john": 142.09,
+              "anthony": 103.5
             },
             "current_streak": {
               "manager_id": "john",
-              "count": 1
+              "count": 2
             }
           }
         },
@@ -187,52 +190,22 @@
           "data": {
             "positional_edge": [
               {
-                "position": "QB",
-                "leader": "b",
-                "projected_ppw": {
-                  "a": 19.38,
-                  "b": 20.56
-                }
-              },
-              {
-                "position": "RB",
-                "leader": "a",
-                "projected_ppw": {
-                  "a": 18.87,
-                  "b": 17.6
-                }
-              },
-              {
                 "position": "WR",
                 "leader": "a",
                 "projected_ppw": {
                   "a": 17.81,
                   "b": 15.67
-                }
+                },
+                "gap": 2.13
               },
               {
                 "position": "TE",
                 "leader": "b",
                 "projected_ppw": {
-                  "a": 9.91,
+                  "a": 9.08,
                   "b": 15.29
-                }
-              },
-              {
-                "position": "K",
-                "leader": "b",
-                "projected_ppw": {
-                  "a": 7.46,
-                  "b": 7.6
-                }
-              },
-              {
-                "position": "DEF",
-                "leader": "a",
-                "projected_ppw": {
-                  "a": 10.34,
-                  "b": 7.65
-                }
+                },
+                "gap": 6.21
               }
             ]
           }
@@ -250,18 +223,30 @@
       },
       "storylines": [
         {
+          "type": "win_probability",
+          "data": {
+            "team_a_pct": 41.6,
+            "team_b_pct": 58.4,
+            "power_score": {
+              "a": 126.11,
+              "b": 134.31
+            },
+            "as_of_week": 14
+          }
+        },
+        {
           "type": "head_to_head",
           "data": {
             "career_record": {
               "dennis": 1,
-              "matt": 0
+              "matt": 1
             },
             "avg_score": {
-              "dennis": 156.08,
-              "matt": 79.58
+              "dennis": 143.19,
+              "matt": 129.12
             },
             "current_streak": {
-              "manager_id": "dennis",
+              "manager_id": "matt",
               "count": 1
             }
           }
@@ -269,12 +254,12 @@
         {
           "type": "notable_matchup",
           "data": {
-            "season": 2025,
-            "week": 4,
+            "season": 2026,
+            "week": 1,
             "phase": "regular",
             "score": {
-              "dennis": 156.08,
-              "matt": 79.58
+              "dennis": 130.3,
+              "matt": 178.66
             },
             "note_key": "highest_combined_score_between_them"
           }
@@ -298,52 +283,13 @@
           "data": {
             "positional_edge": [
               {
-                "position": "QB",
-                "leader": "b",
-                "projected_ppw": {
-                  "a": 19.1,
-                  "b": 19.99
-                }
-              },
-              {
                 "position": "RB",
-                "leader": "b",
-                "projected_ppw": {
-                  "a": 20.63,
-                  "b": 21.55
-                }
-              },
-              {
-                "position": "WR",
-                "leader": "b",
-                "projected_ppw": {
-                  "a": 15.88,
-                  "b": 17.29
-                }
-              },
-              {
-                "position": "TE",
-                "leader": "b",
-                "projected_ppw": {
-                  "a": 11.38,
-                  "b": 11.74
-                }
-              },
-              {
-                "position": "K",
-                "leader": "b",
-                "projected_ppw": {
-                  "a": 6.84,
-                  "b": 7.28
-                }
-              },
-              {
-                "position": "DEF",
                 "leader": "a",
                 "projected_ppw": {
-                  "a": 6.55,
-                  "b": 6.51
-                }
+                  "a": 24.06,
+                  "b": 21.55
+                },
+                "gap": 2.51
               }
             ]
           }
@@ -361,18 +307,30 @@
       },
       "storylines": [
         {
+          "type": "win_probability",
+          "data": {
+            "team_a_pct": 53.7,
+            "team_b_pct": 46.3,
+            "power_score": {
+              "a": 136.12,
+              "b": 132.48
+            },
+            "as_of_week": 14
+          }
+        },
+        {
           "type": "head_to_head",
           "data": {
             "career_record": {
               "nick": 1,
-              "mikey_k": 0
+              "mikey_k": 1
             },
             "avg_score": {
-              "nick": 136.1,
-              "mikey_k": 133.74
+              "nick": 119.53,
+              "mikey_k": 147.53
             },
             "current_streak": {
-              "manager_id": "nick",
+              "manager_id": "mikey_k",
               "count": 1
             }
           }
@@ -412,25 +370,19 @@
                 "position": "QB",
                 "leader": "b",
                 "projected_ppw": {
-                  "a": 18.49,
+                  "a": 19.01,
                   "b": 21.76
-                }
+                },
+                "gap": 2.75
               },
               {
                 "position": "RB",
-                "leader": "b",
+                "leader": "a",
                 "projected_ppw": {
                   "a": 17.75,
-                  "b": 17.98
-                }
-              },
-              {
-                "position": "WR",
-                "leader": "b",
-                "projected_ppw": {
-                  "a": 17.31,
-                  "b": 19.31
-                }
+                  "b": 12.24
+                },
+                "gap": 5.51
               },
               {
                 "position": "TE",
@@ -438,23 +390,8 @@
                 "projected_ppw": {
                   "a": 11.76,
                   "b": 9.61
-                }
-              },
-              {
-                "position": "K",
-                "leader": "a",
-                "projected_ppw": {
-                  "a": 8.23,
-                  "b": 7.62
-                }
-              },
-              {
-                "position": "DEF",
-                "leader": "a",
-                "projected_ppw": {
-                  "a": 7.99,
-                  "b": 6.09
-                }
+                },
+                "gap": 2.15
               }
             ]
           }
@@ -472,19 +409,31 @@
       },
       "storylines": [
         {
+          "type": "win_probability",
+          "data": {
+            "team_a_pct": 42.0,
+            "team_b_pct": 58.0,
+            "power_score": {
+              "a": 135.54,
+              "b": 143.24
+            },
+            "as_of_week": 14
+          }
+        },
+        {
           "type": "head_to_head",
           "data": {
             "career_record": {
               "bill_m": 4,
-              "bob": 6
+              "bob": 7
             },
             "avg_score": {
-              "bill_m": 141.77,
-              "bob": 141.42
+              "bill_m": 142.9,
+              "bob": 145.27
             },
             "current_streak": {
-              "manager_id": "bill_m",
-              "count": 2
+              "manager_id": "bob",
+              "count": 1
             }
           }
         },
@@ -525,15 +474,17 @@
                 "projected_ppw": {
                   "a": 18.77,
                   "b": 21.91
-                }
+                },
+                "gap": 3.14
               },
               {
                 "position": "RB",
                 "leader": "a",
                 "projected_ppw": {
                   "a": 20.95,
-                  "b": 15.05
-                }
+                  "b": 14.98
+                },
+                "gap": 5.97
               },
               {
                 "position": "WR",
@@ -541,31 +492,8 @@
                 "projected_ppw": {
                   "a": 18.13,
                   "b": 23.29
-                }
-              },
-              {
-                "position": "TE",
-                "leader": "a",
-                "projected_ppw": {
-                  "a": 15.41,
-                  "b": 10.78
-                }
-              },
-              {
-                "position": "K",
-                "leader": "b",
-                "projected_ppw": {
-                  "a": 7.66,
-                  "b": 8.02
-                }
-              },
-              {
-                "position": "DEF",
-                "leader": "b",
-                "projected_ppw": {
-                  "a": 6.68,
-                  "b": 8.11
-                }
+                },
+                "gap": 5.16
               }
             ]
           }
@@ -583,31 +511,43 @@
       },
       "storylines": [
         {
+          "type": "win_probability",
+          "data": {
+            "team_a_pct": 41.1,
+            "team_b_pct": 58.9,
+            "power_score": {
+              "a": 123.91,
+              "b": 133.39
+            },
+            "as_of_week": 14
+          }
+        },
+        {
           "type": "head_to_head",
           "data": {
             "career_record": {
-              "owen": 1,
+              "owen": 2,
               "kodi": 0
             },
             "avg_score": {
-              "owen": 129.34,
-              "kodi": 123.0
+              "owen": 146.15,
+              "kodi": 132.41
             },
             "current_streak": {
               "manager_id": "owen",
-              "count": 1
+              "count": 2
             }
           }
         },
         {
           "type": "notable_matchup",
           "data": {
-            "season": 2025,
-            "week": 6,
+            "season": 2026,
+            "week": 1,
             "phase": "regular",
             "score": {
-              "owen": 129.34,
-              "kodi": 123.0
+              "owen": 162.96,
+              "kodi": 141.82
             },
             "note_key": "highest_combined_score_between_them"
           }
@@ -632,51 +572,12 @@
             "positional_edge": [
               {
                 "position": "QB",
-                "leader": "b",
+                "leader": "a",
                 "projected_ppw": {
                   "a": 18.94,
-                  "b": 20.27
-                }
-              },
-              {
-                "position": "RB",
-                "leader": "a",
-                "projected_ppw": {
-                  "a": 17.42,
-                  "b": 15.79
-                }
-              },
-              {
-                "position": "WR",
-                "leader": "a",
-                "projected_ppw": {
-                  "a": 22.42,
-                  "b": 21.71
-                }
-              },
-              {
-                "position": "TE",
-                "leader": "a",
-                "projected_ppw": {
-                  "a": 11.82,
-                  "b": 11.04
-                }
-              },
-              {
-                "position": "K",
-                "leader": "b",
-                "projected_ppw": {
-                  "a": 7.7,
-                  "b": 7.9
-                }
-              },
-              {
-                "position": "DEF",
-                "leader": "a",
-                "projected_ppw": {
-                  "a": 8.13,
-                  "b": 6.54
-                }
+                  "b": 15.91
+                },
+                "gap": 3.04
               }
             ]
           }

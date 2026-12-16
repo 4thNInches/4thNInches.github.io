@@ -1,0 +1,116 @@
+{
+  "season": "2026",
+  "week": 14,
+  "awards": [
+    {
+      "type": "best_bench",
+      "name": "Best Bench",
+      "data": {
+        "manager_id": "mikey_g",
+        "team_name": "Supernova Takeover",
+        "bench_points": 55.9,
+        "top_bench_player": {
+          "name": "RJ Harvey",
+          "points": 15.1
+        }
+      }
+    },
+    {
+      "type": "you_didnt_lose",
+      "name": "You Didn't Lose!",
+      "data": {
+        "winner": {
+          "manager_id": "anthony",
+          "team_name": "Tanner Time",
+          "score": 117.56,
+          "rank": 10
+        },
+        "loser": {
+          "manager_id": "mikey_k",
+          "team_name": "ROK Navy's Finest",
+          "score": 100.64,
+          "rank": 12
+        }
+      }
+    },
+    {
+      "type": "great_defense",
+      "name": "Great Defense!",
+      "data": {
+        "winner": {
+          "manager_id": "anthony",
+          "team_name": "Tanner Time",
+          "score": 117.56
+        },
+        "loser": {
+          "manager_id": "mikey_k",
+          "team_name": "ROK Navy's Finest",
+          "score": 100.64,
+          "rank": 12
+        }
+      }
+    },
+    {
+      "type": "mega_blowout",
+      "name": "Mega Blowout",
+      "data": {
+        "winner": {
+          "manager_id": "nick",
+          "team_name": "Jake From State Farm",
+          "score": 180.74
+        },
+        "loser": {
+          "manager_id": "mark",
+          "team_name": "Supernovas",
+          "score": 114.06
+        },
+        "margin": 66.68
+      }
+    }
+  ],
+  "context": {
+    "weekly_total": 1639.3,
+    "weekly_avg": 136.61,
+    "num_teams": 12,
+    "candidates": [
+      {
+        "type": "highest_score",
+        "rank": 95,
+        "data": {
+          "team_name": "Jake From State Farm",
+          "score": 180.74
+        }
+      },
+      {
+        "type": "biggest_blowout",
+        "rank": 97,
+        "data": {
+          "team_a": "Jake From State Farm",
+          "team_b": "Supernovas",
+          "score_a": 180.74,
+          "score_b": 114.06,
+          "margin": 66.68
+        }
+      },
+      {
+        "type": "lowest_score",
+        "rank": 295,
+        "data": {
+          "team_name": "ROK Navy's Finest",
+          "score": 100.64
+        }
+      },
+      {
+        "type": "closest_game",
+        "rank": 296,
+        "data": {
+          "team_a": "Chig-a-Doodle-Doo",
+          "team_b": "theMadgician",
+          "score_a": 137.58,
+          "score_b": 123.54,
+          "margin": 14.04
+        }
+      }
+    ]
+  }
+}
