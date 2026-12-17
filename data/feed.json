@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:30:49.545037+00:00",
+  "generated_at": "2026-12-17T14:59:22.615497+00:00",
   "window_days": 7,
   "items": [
     {
@@ -335,44 +335,6 @@
       },
       "faab": null,
       "remark": "depth"
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1436747165392203776",
-      "timestamp": 1796909727002,
-      "manager_id": "matt",
-      "team_name": "theMadgician",
-      "added": {
-        "player_id": "LV",
-        "name": "LV",
-        "position": "DEF"
-      },
-      "dropped": {
-        "player_id": "NE",
-        "name": "NE",
-        "position": "DEF"
-      },
-      "faab": null,
-      "remark": "streamer"
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1436361107466895360",
-      "timestamp": 1796887469818,
-      "manager_id": "matt",
-      "team_name": "theMadgician",
-      "added": {
-        "player_id": "NE",
-        "name": "NE",
-        "position": "DEF"
-      },
-      "dropped": {
-        "player_id": "BUF",
-        "name": "BUF",
-        "position": "DEF"
-      },
-      "faab": 0,
-      "remark": "streamer"
     }
   ]
 }
