@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:58:52.489427+00:00",
+  "generated_at": "2026-12-17T05:30:49.545037+00:00",
   "window_days": 7,
   "items": [
     {
@@ -373,78 +373,6 @@
       },
       "faab": 0,
       "remark": "streamer"
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1436623870424522752",
-      "timestamp": 1796880331191,
-      "manager_id": "bob",
-      "team_name": "packerlove24",
-      "added": {
-        "player_id": "10213",
-        "name": "Tre Tucker",
-        "position": "WR"
-      },
-      "dropped": null,
-      "faab": null,
-      "remark": null
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1436623186295791616",
-      "timestamp": 1796880168082,
-      "manager_id": "john",
-      "team_name": "Chig-a-Doodle-Doo",
-      "added": {
-        "player_id": "13968",
-        "name": "Drew Stevens",
-        "position": "K"
-      },
-      "dropped": {
-        "player_id": "GB",
-        "name": "GB",
-        "position": "DEF"
-      },
-      "faab": null,
-      "remark": null
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1436622385011785731",
-      "timestamp": 1796879977041,
-      "manager_id": "bob",
-      "team_name": "packerlove24",
-      "added": {
-        "player_id": "12185",
-        "name": "Spencer Shrader",
-        "position": "K"
-      },
-      "dropped": {
-        "player_id": "7839",
-        "name": "Evan McPherson",
-        "position": "K"
-      },
-      "faab": null,
-      "remark": null
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1436569090532605952",
-      "timestamp": 1796867270647,
-      "manager_id": "anthony",
-      "team_name": "Tanner Time",
-      "added": {
-        "player_id": "2020",
-        "name": "Cairo Santos",
-        "position": "K"
-      },
-      "dropped": {
-        "player_id": "7567",
-        "name": "Kenny Gainwell",
-        "position": "RB"
-      },
-      "faab": null,
-      "remark": null
     }
   ]
 }
