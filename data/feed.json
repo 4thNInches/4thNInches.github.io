@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:26:29.867498+00:00",
+  "generated_at": "2026-12-18T04:56:26.012925+00:00",
   "window_days": 7,
   "items": [
     {
@@ -259,63 +259,6 @@
       },
       "faab": null,
       "remark": "depth"
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1436747253887832064",
-      "timestamp": 1796963070276,
-      "manager_id": "matt",
-      "team_name": "theMadgician",
-      "added": {
-        "player_id": "GB",
-        "name": "GB",
-        "position": "DEF"
-      },
-      "dropped": {
-        "player_id": "13394",
-        "name": "Josh Cameron",
-        "position": "WR"
-      },
-      "faab": 0,
-      "remark": "streamer"
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1436901249759842304",
-      "timestamp": 1796946463578,
-      "manager_id": "anthony",
-      "team_name": "Tanner Time",
-      "added": {
-        "player_id": "12509",
-        "name": "Tre' Harris",
-        "position": "WR"
-      },
-      "dropped": {
-        "player_id": "12700",
-        "name": "Gavin Bartholomew",
-        "position": "TE"
-      },
-      "faab": null,
-      "remark": "depth"
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1436877372128247808",
-      "timestamp": 1796940770707,
-      "manager_id": "john",
-      "team_name": "Chig-a-Doodle-Doo",
-      "added": {
-        "player_id": "8205",
-        "name": "Isiah Pacheco",
-        "position": "RB"
-      },
-      "dropped": {
-        "player_id": "7021",
-        "name": "Rico Dowdle",
-        "position": "RB"
-      },
-      "faab": null,
-      "remark": null
     }
   ]
 }
