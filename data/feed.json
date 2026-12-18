@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:56:26.012925+00:00",
+  "generated_at": "2026-12-18T14:51:12.311671+00:00",
   "window_days": 7,
   "items": [
     {
@@ -202,63 +202,6 @@
       },
       "faab": null,
       "remark": "streamer"
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1437125968828338176",
-      "timestamp": 1797000040779,
-      "manager_id": "anthony",
-      "team_name": "Tanner Time",
-      "added": {
-        "player_id": "9511",
-        "name": "Keaton Mitchell",
-        "position": "RB"
-      },
-      "dropped": {
-        "player_id": "13293",
-        "name": "Ja'Kobi Lane",
-        "position": "WR"
-      },
-      "faab": null,
-      "remark": null
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1437102490515406848",
-      "timestamp": 1796994443113,
-      "manager_id": "nick",
-      "team_name": "Jake From State Farm",
-      "added": {
-        "player_id": "5119",
-        "name": "Jason Sanders",
-        "position": "K"
-      },
-      "dropped": {
-        "player_id": "JAX",
-        "name": "JAX",
-        "position": "DEF"
-      },
-      "faab": null,
-      "remark": null
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1437102277289594880",
-      "timestamp": 1796994392277,
-      "manager_id": "nick",
-      "team_name": "Jake From State Farm",
-      "added": {
-        "player_id": "1264",
-        "name": "Justin Tucker",
-        "position": "K"
-      },
-      "dropped": {
-        "player_id": "11557",
-        "name": "Joe Milton",
-        "position": "QB"
-      },
-      "faab": null,
-      "remark": "depth"
     }
   ]
 }
