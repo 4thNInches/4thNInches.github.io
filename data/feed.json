@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:59:10.856089+00:00",
+  "generated_at": "2026-12-19T19:41:11.993678+00:00",
   "window_days": 7,
   "items": [
     {
@@ -125,7 +125,7 @@
         "position": "QB"
       },
       "faab": null,
-      "remark": null
+      "remark": "depth"
     },
     {
       "type": "waiver_move",
@@ -183,25 +183,6 @@
       },
       "faab": null,
       "remark": "depth"
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1437516921997127680",
-      "timestamp": 1797093251278,
-      "manager_id": "mark",
-      "team_name": "Supernovas",
-      "added": {
-        "player_id": "6528",
-        "name": "Joey Slye",
-        "position": "K"
-      },
-      "dropped": {
-        "player_id": "12524",
-        "name": "Shedeur Sanders",
-        "position": "QB"
-      },
-      "faab": null,
-      "remark": "streamer"
     }
   ]
 }
