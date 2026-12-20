@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:17:16.468500+00:00",
+  "generated_at": "2026-12-20T19:53:58.236337+00:00",
   "window_days": 7,
   "items": [
     {
@@ -58,74 +58,6 @@
       },
       "faab": null,
       "remark": null
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1437897398713081856",
-      "timestamp": 1797183963997,
-      "manager_id": "mark",
-      "team_name": "Supernovas",
-      "added": {
-        "player_id": "13670",
-        "name": "Harrison Wallace III",
-        "position": "WR"
-      },
-      "dropped": {
-        "player_id": "9502",
-        "name": "Tank Dell",
-        "position": "WR"
-      },
-      "faab": null,
-      "remark": "depth"
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1437891399692353536",
-      "timestamp": 1797182533718,
-      "manager_id": "mikey_g",
-      "team_name": "Supernova Takeover",
-      "added": {
-        "player_id": "13394",
-        "name": "Josh Cameron",
-        "position": "WR"
-      },
-      "dropped": null,
-      "faab": null,
-      "remark": null
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1437888282292666368",
-      "timestamp": 1797181790472,
-      "manager_id": "mark",
-      "team_name": "Supernovas",
-      "added": {
-        "player_id": "9502",
-        "name": "Tank Dell",
-        "position": "WR"
-      },
-      "dropped": null,
-      "faab": null,
-      "remark": "depth"
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1437860719084199936",
-      "timestamp": 1797175218891,
-      "manager_id": "mark",
-      "team_name": "Supernovas",
-      "added": {
-        "player_id": "11643",
-        "name": "Jaylen Wright",
-        "position": "RB"
-      },
-      "dropped": {
-        "player_id": "9228",
-        "name": "Bryce Young",
-        "position": "QB"
-      },
-      "faab": null,
-      "remark": "depth"
     }
   ]
 }
