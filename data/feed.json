@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:53:58.236337+00:00",
+  "generated_at": "2026-12-20T23:18:42.025407+00:00",
   "window_days": 7,
   "items": [
     {
@@ -38,25 +38,6 @@
         "position": "RB"
       },
       "faab": 1,
-      "remark": null
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1437937081526546432",
-      "timestamp": 1797193425117,
-      "manager_id": "john",
-      "team_name": "Chig-a-Doodle-Doo",
-      "added": {
-        "player_id": "6797",
-        "name": "Justin Herbert",
-        "position": "QB"
-      },
-      "dropped": {
-        "player_id": "13968",
-        "name": "Drew Stevens",
-        "position": "K"
-      },
-      "faab": null,
       "remark": null
     }
   ]
