@@ -100,10 +100,10 @@
                 "position": "TE",
                 "leader": "b",
                 "projected_ppw": {
-                  "a": 9.91,
+                  "a": 10.88,
                   "b": 15.35
                 },
-                "gap": 5.45
+                "gap": 4.47
               }
             ]
           }
