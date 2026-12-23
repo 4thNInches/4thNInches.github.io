@@ -1,44 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:18:08.344927+00:00",
+  "generated_at": "2026-12-23T11:20:10.794568+00:00",
   "window_days": 7,
-  "items": [
-    {
-      "type": "waiver_move",
-      "transaction_id": "1438742422170374144",
-      "timestamp": 1797408857191,
-      "manager_id": "mikey_g",
-      "team_name": "Supernova Takeover",
-      "added": {
-        "player_id": "13317",
-        "name": "Ted Hurst III",
-        "position": "WR"
-      },
-      "dropped": {
-        "player_id": "12499",
-        "name": "Elic Ayomanor",
-        "position": "WR"
-      },
-      "faab": 0,
-      "remark": null
-    },
-    {
-      "type": "waiver_move",
-      "transaction_id": "1438574863588524032",
-      "timestamp": 1797408857191,
-      "manager_id": "nick",
-      "team_name": "Jake From State Farm",
-      "added": {
-        "player_id": "9506",
-        "name": "Sean Tucker",
-        "position": "RB"
-      },
-      "dropped": {
-        "player_id": "2359",
-        "name": "Ameer Abdullah",
-        "position": "RB"
-      },
-      "faab": 1,
-      "remark": null
-    }
-  ]
+  "items": []
 }
