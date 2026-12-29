@@ -18,12 +18,12 @@
         "DEF": 7.5
       },
       "positional_ranks": {
-        "WR": 10,
         "K": 11,
-        "RB": 1,
-        "TE": 6,
         "DEF": 8,
-        "QB": 3
+        "RB": 1,
+        "WR": 10,
+        "QB": 3,
+        "TE": 6
       },
       "streak": {
         "type": "W",
@@ -49,12 +49,12 @@
         "DEF": 9.71
       },
       "positional_ranks": {
-        "WR": 4,
         "K": 7,
-        "RB": 10,
-        "TE": 11,
         "DEF": 3,
-        "QB": 6
+        "RB": 10,
+        "WR": 4,
+        "QB": 6,
+        "TE": 11
       },
       "streak": {
         "type": "W",
@@ -80,12 +80,12 @@
         "DEF": 9.57
       },
       "positional_ranks": {
-        "WR": 12,
         "K": 6,
-        "RB": 12,
-        "TE": 7,
         "DEF": 4,
-        "QB": 12
+        "RB": 12,
+        "WR": 12,
+        "QB": 12,
+        "TE": 7
       },
       "streak": {
         "type": "W",
@@ -111,12 +111,12 @@
         "DEF": 9.21
       },
       "positional_ranks": {
-        "WR": 11,
         "K": 3,
-        "RB": 3,
-        "TE": 12,
         "DEF": 6,
-        "QB": 8
+        "RB": 3,
+        "WR": 11,
+        "QB": 8,
+        "TE": 12
       },
       "streak": {
         "type": "L",
@@ -142,12 +142,12 @@
         "DEF": 6.5
       },
       "positional_ranks": {
-        "WR": 8,
         "K": 2,
-        "RB": 5,
-        "TE": 8,
         "DEF": 9,
-        "QB": 1
+        "RB": 5,
+        "WR": 8,
+        "QB": 1,
+        "TE": 8
       },
       "streak": {
         "type": "L",
@@ -173,12 +173,12 @@
         "DEF": 8.0
       },
       "positional_ranks": {
-        "WR": 7,
         "K": 5,
-        "RB": 8,
-        "TE": 1,
         "DEF": 7,
-        "QB": 11
+        "RB": 8,
+        "WR": 7,
+        "QB": 11,
+        "TE": 1
       },
       "streak": {
         "type": "W",
@@ -204,12 +204,12 @@
         "DEF": 11.86
       },
       "positional_ranks": {
-        "WR": 2,
         "K": 12,
-        "RB": 6,
-        "TE": 5,
         "DEF": 1,
-        "QB": 9
+        "RB": 6,
+        "WR": 2,
+        "QB": 9,
+        "TE": 5
       },
       "streak": {
         "type": "L",
@@ -235,12 +235,12 @@
         "DEF": 5.64
       },
       "positional_ranks": {
-        "WR": 9,
         "K": 4,
-        "RB": 2,
-        "TE": 10,
         "DEF": 12,
-        "QB": 4
+        "RB": 2,
+        "WR": 9,
+        "QB": 4,
+        "TE": 10
       },
       "streak": {
         "type": "L",
@@ -266,12 +266,12 @@
         "DEF": 6.29
       },
       "positional_ranks": {
-        "WR": 3,
         "K": 1,
-        "RB": 9,
-        "TE": 9,
         "DEF": 10,
-        "QB": 10
+        "RB": 9,
+        "WR": 3,
+        "QB": 10,
+        "TE": 9
       },
       "streak": {
         "type": "L",
@@ -297,12 +297,12 @@
         "DEF": 6.29
       },
       "positional_ranks": {
-        "WR": 5,
         "K": 9,
-        "RB": 11,
-        "TE": 3,
         "DEF": 11,
-        "QB": 5
+        "RB": 11,
+        "WR": 5,
+        "QB": 5,
+        "TE": 3
       },
       "streak": {
         "type": "W",
@@ -328,12 +328,12 @@
         "DEF": 10.43
       },
       "positional_ranks": {
-        "WR": 1,
         "K": 10,
-        "RB": 4,
-        "TE": 2,
         "DEF": 2,
-        "QB": 2
+        "RB": 4,
+        "WR": 1,
+        "QB": 2,
+        "TE": 2
       },
       "streak": {
         "type": "L",
@@ -359,12 +359,12 @@
         "DEF": 9.29
       },
       "positional_ranks": {
-        "WR": 6,
         "K": 8,
-        "RB": 7,
-        "TE": 4,
         "DEF": 5,
-        "QB": 7
+        "RB": 7,
+        "WR": 6,
+        "QB": 7,
+        "TE": 4
       },
       "streak": {
         "type": "W",
